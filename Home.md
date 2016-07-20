@@ -321,10 +321,7 @@ Windows 7 or above: 2.5.6.zip
 
 **12、VPS端安装FS**
 ```
-rm -f install_fs.sh
-wget  http://fs.d1sm.net/finalspeed/install_fs.sh
-chmod +x install_fs.sh
-./install_fs.sh 2>&1 | tee install.log
+wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/finalspeed/master/install_fs.sh && bash install_fs.sh
 #一键安装
 
 tail -f /fs/server.log
@@ -343,9 +340,15 @@ sh /fs/restart.sh; tail -f /fs/server.log
 #重新启动
 
 ```
-**13、电脑端安装FS**
+**13、电脑端安装FS(内含OS X和WIN)以及使用教程**
 
-[http://www.ip4a.com/t/513.html](http://www.ip4a.com/t/513.html)
+下载地址
+
+[https://codeload.github.com/91yun/finalspeed/zip/master](https://codeload.github.com/91yun/finalspeed/zip/master)
+
+使用教程
+
+[https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html](https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html)
 
 **14、流量统计**
 ```
