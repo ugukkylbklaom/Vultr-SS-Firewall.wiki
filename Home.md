@@ -51,11 +51,12 @@
 
 点击
 
-[http://www.vultr.com/?ref=6892882](http://www.vultr.com/?ref=6892882)   普通推广链接，优惠码：NGINX20 (20美元优惠码，时效1年，使用时，先remove预设的50$新账户优惠码，50$的不划算，只能用2个月，而20$可以用12个月)
+
+[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  暑期优惠链接(可得20$抵用现金)，**推荐## **
 
 OR
 
-[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  暑期优惠链接(可得20$抵用现金)，**推荐**
+[http://www.vultr.com/?ref=6892882](http://www.vultr.com/?ref=6892882)   普通推广链接，优惠码：NGINX20 (20美元优惠码，时效1年，使用时，先remove预设的50$新账户优惠码，50$的不划算，只能用2个月，而20$可以用12个月)
 
 进入官网，点sign up 注册
 
