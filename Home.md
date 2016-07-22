@@ -5,15 +5,15 @@
 **如有不清楚或出现错误，请在https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues 留言，记得附上错误的相关信息**
 
 ---
-本超速科学上网教程：
+本超速科学上网教程可以：
 
-1. 就是可以科学上网
+1. 0障碍 番羽 土啬
 
 1. 上网速度满速
 
 1. 服务器端安全性高
 
-1. 0障碍
+1. 支持手机，电脑等各种终端
 
 **如嫌麻烦，可直接下拉到底，加群购买，或者在https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues 内留下邮箱**
 ---
