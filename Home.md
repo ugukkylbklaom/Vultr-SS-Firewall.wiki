@@ -52,7 +52,7 @@
 点击
 
 
-[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  暑期优惠链接(可得20$抵用现金)，**推荐## **
+[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  暑期优惠链接(可得20$抵用现金)，**推荐**
 
 OR
 
