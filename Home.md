@@ -381,6 +381,15 @@ sudo ss-bash/ssadmin.sh add port password  limits
 #例如sudo ss-bash/ssadmin.sh add 8388 123456 10G
 #表示8388端口的密码是123456，流量限制10G
 #只有ssmlt.json在此文件中的用户才能正常使用SS
+#当10G用完后就会断网，此时fianlspeed中还可以看到ping值但是无法联网
+#你需要估算自己的使用量，在sudo crontab中加入定时命令，定时清空使用量
+
+sudo crontab -e
+#进入crontab，按i编辑
+
+5 0 1 * * root sudo ss-bash/ssadmin.sh reset_all_used
+#加入此条命令
+#表示每月1日0点5分的时候 全部用户流量限制置零
 
 sudo ss-bash/ssadmin.sh start
 #启动
