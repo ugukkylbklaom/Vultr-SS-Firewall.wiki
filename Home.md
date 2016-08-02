@@ -391,6 +391,9 @@ sudo crontab -e
 #加入此条命令
 #表示每月1日0点5分的时候 全部用户流量限制置零
 
+按esc键，输入:wq
+#退出crontab并保存
+
 sudo ss-bash/ssadmin.sh start
 #启动
 
