@@ -323,7 +323,7 @@ Windows 7 or above: 2.5.6.zip
 
 [https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
 
-@ Windows8.1/Windows7/Windows 10/Mac OSX 下使用教程
+@ Windows8.1/Windows7/Windows 10/Mac OS X/Android 下使用教程
 
 [http://blog.lhuac.com/3/](http://blog.lhuac.com/3/)
 
