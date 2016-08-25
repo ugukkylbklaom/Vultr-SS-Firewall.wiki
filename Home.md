@@ -323,13 +323,11 @@ Windows 7 or above: 2.5.6.zip
 
 [https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
 
-@ Windows8.1/Windows7/Windows 10下视频教程  
+@ Windows8.1/Windows7/Windows 10/Mac OSX 下使用教程
 
-链接:[http://pan.baidu.com/s/1dDkwJwX](http://pan.baidu.com/s/1dDkwJwX)  密码: y4ej
-     
-@ Mac OSX下使用教程
+[http://blog.lhuac.com/3/](http://blog.lhuac.com/3/)
 
-链接:[http://pan.baidu.com/s/1eQ7vBgA](http://pan.baidu.com/s/1eQ7vBgA)  密码: mfet
+
 
 
 **12、VPS端安装FS**
