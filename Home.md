@@ -13,7 +13,7 @@ KEYWORDS/关键字：SS  Shadowsocks  VPN  翻墙  Fail2ban  iptables  ssh  MAC 
 
 1. 0障碍 番羽 土啬
 
-1. 上网速度满速
+1. 上网速度满速,10M 可以看youtube 1080P，50M可以看4K
 
 1. 服务器端安全性高
 
