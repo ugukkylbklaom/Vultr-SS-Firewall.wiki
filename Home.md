@@ -1,6 +1,6 @@
-### **番羽 土啬 教 程**
+### **翻墙教程**
 
-KEYWORDS/关键字：翻墙  SS  Shadowsocks  VPN  VPS  Fail2ban  iptables  ssh  MAC OS X  Windows
+KEYWORDS/关键字：翻墙  Shadowsocks  SS  Vultr  VPN  VPS  Fail2ban  iptables  ssh  MAC OS X  Windows
 ---
 **欢迎转载，请附上链接**
 
