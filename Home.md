@@ -146,7 +146,7 @@ chmod 600 /user/.ssh /id_rsa
 
 ＃上传公钥(/user/.ssh /id_rsa.pub)到VPS
 
-brew install ssh-copy-id
+brew install ssh-copy-id   如果windows上没有ssh-copy-id这个脚本，可以用(https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983)[https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983]  这个
 #安装ssh-copy-id工具
 
 ssh-copy-id -i /user/.ssh /id_rsa.pub  A@IP_address
