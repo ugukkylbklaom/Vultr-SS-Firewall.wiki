@@ -345,12 +345,17 @@ chmod +x /etc/rc.local
 
 vi /etc/rc.local
 #按i编辑，加入一条 sh /fs/start.sh
+#然后输入 :wq  保存 退出
 
 crontab -e
+#编辑crontab
+
+0 3 * * *  sh /fs/restart.sh
 #每天晚上3点自动重启，加入0 3 * * *  sh /fs/restart.sh
 
 sh /fs/restart.sh; tail -f /fs/server.log
 #重新启动
+#然后输入 :wq  保存 退出
 
 ```
 **13、电脑端安装FS(内含OS X和WIN)以及使用教程**
