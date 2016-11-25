@@ -353,7 +353,7 @@ crontab -e
 0 3 * * *  sh /etc/init.d/finalspeed restart
 #每天晚上3点自动重启，加入0 3 * * *  sh /etc/init.d/finalspeed restart
 
-sh /fs/restart.sh; tail -f /fs/server.log
+sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 #重新启动
 #然后输入 :wq  保存 退出
 
