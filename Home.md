@@ -344,13 +344,13 @@ chmod +x /etc/rc.local
 #设置开机启动
 
 vi /etc/rc.local
-#按i编辑，加入一条 sh /fs/start.sh
+#按i编辑，加入一条 sh /etc/init.d/finalspeed
 #然后输入 :wq  保存 退出
 
 crontab -e
 #编辑crontab
 
-0 3 * * *  sh /fs/restart.sh
+0 3 * * *  sh /etc/init.d/finalspeed restart
 #每天晚上3点自动重启，加入0 3 * * *  sh /fs/restart.sh
 
 sh /fs/restart.sh; tail -f /fs/server.log
