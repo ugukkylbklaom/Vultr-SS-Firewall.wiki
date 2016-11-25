@@ -351,7 +351,7 @@ crontab -e
 #编辑crontab
 
 0 3 * * *  sh /etc/init.d/finalspeed restart
-#每天晚上3点自动重启，加入0 3 * * *  sh /fs/restart.sh
+#每天晚上3点自动重启，加入0 3 * * *  sh /etc/init.d/finalspeed restart
 
 sh /fs/restart.sh; tail -f /fs/server.log
 #重新启动
