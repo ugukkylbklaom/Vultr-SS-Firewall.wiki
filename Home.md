@@ -296,7 +296,7 @@ vi /etc/shadowsocks.json
     "server":"0.0.0.0",
     "server_port":XXX,#自定义
     "local_address":"127.0.0.1",
-    "local_port":"1080",
+    "local_port":1080,
     "password":"自定义",   #自定义
     "timeout":300,
     "method":"aes-256-cfb",
