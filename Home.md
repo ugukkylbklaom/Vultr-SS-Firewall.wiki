@@ -38,7 +38,8 @@ KEYWORDS/关键字：翻墙  Shadowsocks  SS  Vultr  VPN  VPS  Fail2ban  iptable
 
 ---
 
-教程正式开始：
+**教程正式开始：**
+----
 
 **注册、支付：**
 
