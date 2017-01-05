@@ -19,6 +19,8 @@ KEYWORDS/关键字：翻墙  Shadowsocks  SS  Vultr  VPN  VPS  Fail2ban  iptable
 
 1. 支持手机，电脑等各种终端
 
+1. vultr支持设置快照(free)，IP被封后只要用快照覆盖，主机IP就会变了
+
 **如嫌麻烦，可直接下拉到底，加群购买，或者在https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues 内留下邮箱**
 ---
 需要准备的材料有：
