@@ -1,4 +1,4 @@
-### **翻墙教程**
+### **[原创]自建Shadowsocks教程，速度安全，兼而有之，适合非IT专业人士 (限18岁以上**
 
 KEYWORDS/关键字：翻墙  Shadowsocks  SS  Vultr  VPN  VPS  Fail2ban  iptables  ssh  MAC OS X  Windows
 ---
