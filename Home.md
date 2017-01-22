@@ -497,9 +497,9 @@ Linux 32
 
 ---
 
-**Telegram频道(购买专用，进channel请保持在线，并留下自己的邮箱)**
+**Telegram频道(购买专用，进channel请保持在线)**
 
-[https://telegram.me/TUYvcdfgbivf](https://telegram.me/TUYvcdfgbivf)
+[https://telegram.me/yourownSS](https://telegram.me/yourownSS)
 
 ---
 本文hash_1：vsFYF^*g7g*^R*G(G*F%^DIGOUGe^&$%&bKBUY
