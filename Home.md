@@ -370,6 +370,8 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 
 [https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html](https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html)
 
+按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
+
 **14、在VPS上进行流量统计**
 
 此是CMD_1或terminal_1，为VPS端的操作
