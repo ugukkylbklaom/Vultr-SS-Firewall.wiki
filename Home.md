@@ -321,6 +321,8 @@ service iptables save
 ```
 **11、安装电脑端的SS**
 
+新建一文件夹，文件名自己取。以下2选一，下到新建文件夹中
+
 OS X ShadowsocksX: 2.6.3.dmg
 
 [https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
@@ -328,12 +330,6 @@ OS X ShadowsocksX: 2.6.3.dmg
 Windows 7 or above: 2.5.6.zip
 
 [https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
-
-@ Windows8.1/Windows7/Windows 10/Mac OS X/Android 下使用教程
-
-[http://blog.lhuac.com/3/](http://blog.lhuac.com/3/)
-
-
 
 
 **12、VPS端安装FS**
@@ -364,15 +360,19 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 ```
 **13、电脑端安装FS(内含OS X和WIN)以及使用教程**
 
+新建一文件夹，名字自己取，下载到此文件夹中
+
 下载地址
 
 [https://codeload.github.com/91yun/finalspeed/zip/master](https://codeload.github.com/91yun/finalspeed/zip/master)
 
-使用教程
+使用教程，照此教程设置shadowsocks和finalspeed，简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
 
 [https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html](https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html)
 
-**14、流量统计**
+**14、在VPS上进行流量统计**
+
+此是CMD_1或terminal_1，为VPS端的操作
 ```
 yum install git 
 #安装git
