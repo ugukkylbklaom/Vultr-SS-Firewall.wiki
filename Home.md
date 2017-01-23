@@ -499,7 +499,7 @@ Linux 32
 
 ---
 
-**Telegram频道(购买专用，进channel请保持在线，群主会联系你的)**
+**Telegram频道(购买专用，进channel请保持在线，群主会在telegram上联系你)**
 
 [https://telegram.me/yourownSS](https://telegram.me/yourownSS)
 
