@@ -7,7 +7,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 **https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki**
 
-**如有不清楚或出现错误，请在https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues 留言，记得附上错误的相关信息**
+**如有不清楚或出现错误，请[在此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues) 留言，记得附上错误的相关信息**
 
 ---
 本超速科学上网教程可以：
@@ -22,7 +22,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 1. vultr支持设置快照(free)，IP被封后只要用快照覆盖，主机IP就会变了
 
-**如嫌麻烦，可直接下拉到底，加群购买，或者在https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues 内留下邮箱**
+**如嫌麻烦，可直接下拉到底，加群购买，或者[在此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)内留下邮箱**
 ---
 需要准备的材料有：
 
