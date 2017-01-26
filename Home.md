@@ -390,7 +390,6 @@ vi ss-bash/sslib.sh
 #    $SSSERVER -c $JSON_FILE -d start --log-file /var/log/shadowsocks.log --pid-file $SSSERVER_PID 2>/dev/null #>/dev/null &
 #    #echo $! > $SSSERVER_PID
 #}
-```
 
 sudo crontab -e
 #进入crontab，按i编辑
