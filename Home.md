@@ -383,13 +383,22 @@ sudo ss-bash/ssadmin.sh add port password  limits
 #当10G用完后就会断网，此时fianlspeed中还可以看到ping值但是无法联网
 #你需要估算自己的使用量，在sudo crontab中加入定时命令，定时清空使用量
 
-vi ss-bash/sslib.sh
+vi ss-bash/ssadmin.sh
 #修改ss的日志位置，保证日志正常输出
 #找到第71行的run_ssserver函数，修改成下面的样子(第一列#不算)，具体即修改72行，73行前加注释符号#
 #run_ssserver () {
 #    $SSSERVER -c $JSON_FILE -d start --log-file /var/log/shadowsocks.log --pid-file $SSSERVER_PID 2>/dev/null #>/dev/null &
 #    #echo $! > $SSSERVER_PID
 #}
+#输入:wq 退出保存
+
+which ssserver
+#找到ssserver的目录
+
+vi ss-bash/sslib.sh
+#在第24行，有SSSERVER=，查看ssserver的位置是否和上面的一致，
+#如果不同，把等号后面的改成which ssserver显示的内容
+#输入:wq 退出保存
 
 sudo crontab -e
 #进入crontab，按i编辑
@@ -401,8 +410,8 @@ sudo crontab -e
 按esc键，输入:wq
 #退出crontab并保存
 
-sudo ss-bash/ssadmin.sh start
-#启动
+sudo ss-bash/ssadmin.sh restart
+#重新启动ss-bash
 
 sudo ss-bash/ssadmin.sh help
 #具体用法见此命令
