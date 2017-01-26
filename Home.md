@@ -413,8 +413,9 @@ sudo ss-bash/ssadmin.sh help
 #按ESC  :wq 退出并保存
 
 
-#一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 用ls -la | sed "s:^:`pwd`/:"列出目录下ss-bash
-#是否安装，若没有，用git clone https://github.com/hellofwy/ss-bash安装。
+#一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 
+#用ls -la | sed "s:^:`pwd`/:"列出所有文件的目录，查看ss-bash
+#是否安装，若没有，用git clone https://github.com/hellofwy/ss-bash重新安装。
 
 ```
 
