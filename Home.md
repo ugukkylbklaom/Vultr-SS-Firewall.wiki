@@ -383,6 +383,14 @@ sudo ss-bash/ssadmin.sh add port password  limits
 #当10G用完后就会断网，此时fianlspeed中还可以看到ping值但是无法联网
 #你需要估算自己的使用量，在sudo crontab中加入定时命令，定时清空使用量
 
+vi ss-bash/sslib.sh
+#找到第71行的run_ssserver函数，修改成下面的样子(第一列#不算)，具体即修改72行，73行前加注释符号#
+#run_ssserver () {
+#    $SSSERVER -c $JSON_FILE -d start --log-file /var/log/shadowsocks.log --pid-file $SSSERVER_PID 2>/dev/null #>/dev/null &
+#    #echo $! > $SSSERVER_PID
+#}
+```
+
 sudo crontab -e
 #进入crontab，按i编辑
 
@@ -404,6 +412,12 @@ sudo ss-bash/ssadmin.sh help
 ##加一句 sudo ss-bash/ssadmin.sh start  让ss-bash开机启动
 ##按ESC  :wq 退出并保存
 
+
+##一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 用ls -la | sed "s:^:`pwd`/:"列出目录下ss-bash
+##是否安装，若没有，用git clone https://github.com/hellofwy/ss-bash安装。
+##
+##
+
 ```
 
 
@@ -414,6 +428,9 @@ ifconfig eth0
 
 ssserver -c /etc/shadowsocks.json  -d restart; tail  -f -n 20 /var/log/shadowsocks.log
 #重启SS+查看最后20行
+
+ls -la | sed "s:^:`pwd`/:"
+# 列出文件夹内所有文件的绝对路径
 
 pip show shadowsocks
 #查看当前版本
