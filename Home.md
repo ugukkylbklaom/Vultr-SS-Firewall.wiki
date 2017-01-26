@@ -283,14 +283,9 @@ sudo service fail2ban restart
 ```
 **10、VPS端安装Shadowsocks**
 ```
-yum install python-setuptools && easy_install pip
-yum install libevent
-yum install python-devel
-pip install gevent
-yum install openssl-devel
-yum install swig
-pip install M2Crypto
-pip install shadowsocks
+yum install python-setuptools && easy_install pip; yum install libevent; yum install python-devel; pip install gevent; yum install openssl-devel; yum install swig; yum install gcc; pip install M2Crypto; pip install shadowsocks
+##安装python-setuptools，easy_install pip，libevent，python-devel，gevent，openssl-devel，swig，gcc，M2Crypto，shadowsocks等安装包
+##期间需要输入y来确认
 
 vi /etc/shadowsocks.json  
 #按i编辑 
