@@ -384,6 +384,7 @@ sudo ss-bash/ssadmin.sh add port password  limits
 #你需要估算自己的使用量，在sudo crontab中加入定时命令，定时清空使用量
 
 vi ss-bash/sslib.sh
+#修改ss的日志位置，保证日志正常输出
 #找到第71行的run_ssserver函数，修改成下面的样子(第一列#不算)，具体即修改72行，73行前加注释符号#
 #run_ssserver () {
 #    $SSSERVER -c $JSON_FILE -d start --log-file /var/log/shadowsocks.log --pid-file $SSSERVER_PID 2>/dev/null #>/dev/null &
@@ -407,16 +408,14 @@ sudo ss-bash/ssadmin.sh start
 sudo ss-bash/ssadmin.sh help
 #具体用法见此命令
 
-##设置开机启动  vi /etc/rc.local  按i进入insert编辑
-##可以看到有刚才让SS开机启动的命令，你可以在它前面加#注释掉
-##加一句 sudo ss-bash/ssadmin.sh start  让ss-bash开机启动
-##按ESC  :wq 退出并保存
+#设置开机启动  vi /etc/rc.local  按i进入insert编辑
+#可以看到有刚才让SS开机启动的命令，你可以在它前面加#注释掉
+#加一句 sudo ss-bash/ssadmin.sh start  让ss-bash开机启动
+#按ESC  :wq 退出并保存
 
 
-##一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 用ls -la | sed "s:^:`pwd`/:"列出目录下ss-bash
-##是否安装，若没有，用git clone https://github.com/hellofwy/ss-bash安装。
-##
-##
+#一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 用ls -la | sed "s:^:`pwd`/:"列出目录下ss-bash
+#是否安装，若没有，用git clone https://github.com/hellofwy/ss-bash安装。
 
 ```
 
