@@ -153,7 +153,7 @@ chmod 600 /user/.ssh /id_rsa
 brew install ssh-copy-id
 #安装ssh-copy-id工具，如果windows上没有ssh-copy-id这个脚本，可以用https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983
 
-ssh-copy-id -i /user/.ssh /id_rsa.pub  A@IP_address
+ssh-copy-id -i /user/.ssh /id_rsa.pub A@IP_address
 #把公钥 /user/.ssh /id_rsa.pub
 #上传到账户 A 中的 /home/A/.ssh/authorized_keys
  
