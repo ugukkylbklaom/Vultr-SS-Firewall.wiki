@@ -303,10 +303,8 @@ vi /etc/shadowsocks.json
 }
 # ESC退出  :wq保存
 
-sudo ssserver -c /etc/shadowsocks.json  -d start --user A 
-＃用ssuser这个用户来运行ss
-
-echo 'ssserver -c /etc/shadowsocks.json -d start' >> /etc/rc.local 
+sudo ssserver -c /etc/shadowsocks.json -d start --user A; echo 'ssserver -c /etc/shadowsocks.json -d start' >> /etc/rc.local
+＃用ssuser这个用户来运行ss 
 ＃开机启动
 
 iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
@@ -330,11 +328,9 @@ Windows 7 or above: 2.5.6.zip
 
 **12、VPS端安装FS**
 ```
-wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/finalspeed/master/install_fs.sh && bash install_fs.sh
+wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/finalspeed/master/install_fs.sh && bash install_fs.sh; tail -f /fs/server.log
 #一键安装
-
-tail -f /fs/server.log
-#查看日志，如果有success字样则表示成功安装
+#查看日志，如果有success字样则表示成功安装。按ctrl+c退出
 
 chmod +x /etc/rc.local
 #设置开机启动
@@ -372,13 +368,9 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 
 此是CMD_1或terminal_1，为VPS端的操作
 ```
-yum install git 
+yum install git; yum install bc; git clone https://github.com/hellofwy/ss-bash
 #安装git
-
-yum install bc
 #安装计算器
-
-git clone https://github.com/hellofwy/ss-bash
 #安装ss-bash
 
 ssserver -c /etc/shadowsocks.json  -d stop
