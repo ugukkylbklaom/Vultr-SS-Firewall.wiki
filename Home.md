@@ -390,7 +390,7 @@ vi ss-bash/ssadmin.sh
 #    $SSSERVER -c $JSON_FILE -d start --log-file /var/log/shadowsocks.log --pid-file $SSSERVER_PID 2>/dev/null #>/dev/null &
 #    #echo $! > $SSSERVER_PID
 #}
-#输入:wq 退出保存
+#按 esc 退出编辑，输入:wq 退出保存
 
 which ssserver
 #找到ssserver的目录
@@ -398,7 +398,7 @@ which ssserver
 vi ss-bash/sslib.sh
 #在第24行，有SSSERVER=，查看ssserver的位置是否和上面的一致，
 #如果不同，把等号后面的改成which ssserver显示的内容
-#输入:wq 退出保存
+#按 esc 退出编辑，输入:wq 退出保存
 
 sudo crontab -e
 #进入crontab，按i编辑
