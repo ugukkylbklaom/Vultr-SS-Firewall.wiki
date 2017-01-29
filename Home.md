@@ -16,6 +16,8 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 1. 上网速度满速,10M 可以看youtube 1080P，50M可以看4K(靠的是开源的finalspeed)
 
+1. 统计并限制多端口的流量，确保总量不会超出套餐的限制
+
 1. 服务器端安全性高(靠的是开源的fail2ban和iptables)
 
 1. 支持手机，电脑等各种终端
