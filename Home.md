@@ -191,7 +191,7 @@ ssh -i  /Users/.ssh/id_rsa  A@XXXXX
 #尝试登陆，若成功就关闭CMD
 ```
 
-###7、转回CMD_1或terminal_1**
+###7、转回CMD_1或terminal_1
 
 ```
 vi /etc/ssh/sshd_config
