@@ -390,7 +390,7 @@ sudo ss-bash/ssadmin.sh add port password  limits
 
 vi ss-bash/ssadmin.sh
 #修改ss的日志位置，保证日志正常输出
-#找到第71行的run_ssserver函数，修改成下面的样子(第一列#不算)，具体即修改72行，73行前加注释符号#
+#找到第71行的run_ssserver函数，修改成下面的样子(第一列#不算)，具体即修改72行，且在73行前加注释符号#
 #run_ssserver () {
 #    $SSSERVER -c $JSON_FILE -d start --log-file /var/log/shadowsocks.log --pid-file $SSSERVER_PID 2>/dev/null #>/dev/null &
 #    #echo $! > $SSSERVER_PID
