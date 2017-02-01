@@ -294,14 +294,14 @@ yum install python-setuptools && easy_install pip; yum install libevent; yum ins
 ##期间需要输入y来确认
 
 vi /etc/shadowsocks.json  
-#按i编辑 
+#按i编辑 (记得把注释内容，#标记，删去)
 
 {
     "server":"0.0.0.0",
     "server_port":XXX,#自定义
     "local_address":"127.0.0.1",
     "local_port":1080,
-    "password":"自定义",   #自定义
+    "password":"*****",#自定义，必须超过8位，包含0-9,a-z,A-Z,各种％＊&字符
     "timeout":300,
     "method":"aes-256-cfb",
     "fast_open": false
