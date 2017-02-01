@@ -1,6 +1,7 @@
 ### **[原创]自建Shadowsocks教程，速度安全，兼而有之，适合非IT专业人士 (限18岁以上**
 
 ### **[原创]一整套翻墙方案，翻墙，速度，安全，面面俱到**
+
 ---
 keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows"
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
@@ -75,14 +76,14 @@ OR
 
 **这样一共就有免费的30$，可以用6个月**
 
-**部署：**
+###2、部署：
 
-2、支付完毕后，回到Vulrt的界面，点击右侧的＋号，deploy一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择CentOS 7，套餐选5$一个月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，然后你注册的邮箱可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
+支付完毕后，回到Vulrt的界面，点击右侧的＋号，deploy一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择CentOS 7，套餐选5$一个月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，然后你注册的邮箱可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
 
 
 设置安全措施：(MAC)，WIN上可以使用Putty，下载链接 [https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)   beta 0.6  For Windows on Intel x86，MD5：ba78410702f0cc8453da1afbb2a8b670
 
-**3、windows 按win+R，打开CMD，OS X打开terminal，**
+###3、windows 按win+R，打开CMD，OS X打开terminal，
 
 **此是CMD_1或terminal_1**
 
@@ -110,7 +111,7 @@ yum install iptables-services
 #安装防火墙
 ```
 
-**4、WINdows 按win+R，打开CMD，OS X打开terminal，**
+###4、WINdows 按win+R，打开CMD，OS X打开terminal，
 
 **此是CMD_2或terminal_2，为A账户设置SSH Key**
 ```
@@ -169,7 +170,8 @@ Warning: Permanently added 'XXXXXXXX' (RSA) to the list of known hosts. user@XXX
 ~/.ssh/authorized_keys  to make sure we haven't added extra keys that you weren't expecting.
 ```
 
-**5、设置公钥权限**
+###5、设置公钥权限
+
 ```
 chmod 400 /home/A/.ssh/authorized_keys
 #将authorized_keys 的权限设置为对拥有者只读，其他用户没有任何权限
@@ -181,13 +183,16 @@ chattr +i /home/A/.ssh
 #设置 ~./ssh 的 immutable 位权限，
 #防止重命名 ~/.ssh ，然后新建新的 ~/.ssh 目录和 authorized_keys 文件 攥改密码
 ```
-**6、新建一个CMD或terminal，检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的CMD terminal**
+
+###6、新建一个CMD或terminal，检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的CMD terminal
+
 ```
 ssh -i  /Users/.ssh/id_rsa  A@XXXXX
 #尝试登陆，若成功就关闭CMD
 ```
 
-**7、转回CMD_1或terminal_1**
+###7、转回CMD_1或terminal_1**
+
 ```
 vi /etc/ssh/sshd_config
 #编辑 config 文件，按i编辑
@@ -220,7 +225,9 @@ service iptables save  #保存
 service sshd restart
 ##重启 SSH
 ```
-**8 、在本机设置 config 文件方便 SSH-Key 登陆，转回CMD_2或terminal_2**
+
+###8、在本机设置 config 文件方便 SSH-Key 登陆，转回CMD_2或terminal_2
+
 ```
 vi ~/.ssh/config  #在私钥所在的.ssh 文件夹内新建一个 config 文件
  
@@ -236,7 +243,9 @@ IdentityFile  ~/.ssh/ id_rsa            #使用的密钥文件密钥文件，本
 ssh vps
 #输入ssh vps来验证能否登陆A
 ```
-**9、设置fail2ban，防止暴力破解**
+
+###9、设置fail2ban，防止暴力破解
+
 ```
 sudo su 
 ＃输密码，转回ROOT
@@ -285,7 +294,9 @@ maxretry = 5
 sudo service fail2ban restart
 #重启 fail2ban
 ```
-**10、VPS端安装Shadowsocks**
+
+###10、VPS端安装Shadowsocks
+
 ```
 yum install python-setuptools && easy_install pip; yum install libevent; yum install python-devel; pip install gevent; yum install openssl-devel; yum install swig; yum install gcc; pip install M2Crypto; pip install shadowsocks
 ##安装python-setuptools，easy_install pip，libevent，python-devel，
@@ -317,7 +328,8 @@ iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
 service iptables save
 #保存iptables的更改
 ```
-**11、安装电脑端的SS**
+
+###11、安装电脑端的SS
 
 新建一文件夹，文件名自己取。以下2选一，下到新建文件夹中
 
@@ -330,7 +342,8 @@ Windows 7 or above: 2.5.6.zip
 [https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
 
 
-**12、VPS端安装FS**
+###12、VPS端安装FS
+
 ```
 wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/finalspeed/master/install_fs.sh && bash install_fs.sh; tail -f /fs/server.log
 #一键安装
@@ -354,7 +367,8 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 #然后输入 :wq  保存 退出
 
 ```
-**13、电脑端安装FS(内含OS X和WIN)以及使用教程**
+
+###13、电脑端安装FS(内含OS X和WIN)以及使用教程
 
 新建一文件夹，名字自己取，下载到此文件夹中
 
@@ -368,7 +382,7 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 
 按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
 
-**14、在VPS上进行流量统计**
+###14、在VPS上进行流量统计
 
 此是CMD_1或terminal_1，为VPS端的操作
 ```
