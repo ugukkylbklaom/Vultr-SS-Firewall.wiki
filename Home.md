@@ -59,7 +59,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 绑定完信用卡之后，打客服电话， [https://www.paypal.com/selfhelp/contact/call](https://www.paypal.com/selfhelp/contact/call) 输入自己的动态识别码。接通之后问先客服一些的问题，比如外币消费的币种是什么？外币转换的费用怎么计算？用信用卡的话什么时候记账？用paypal却信用卡被盗刷了怎么办？等等。越详细越专业越好，同时客服会看你的账户状态，有没有什么违规，新用户一般是ok的。你要问的问题都问清楚了后，直接问他，为了客户体验，本人能不能申请一个10$的红包，谢谢。(态度要好，礼貌用语要用足)，如果她同意了，向他询问能否直接打到自己的账户余额，一般都会同意，等10分钟就到Paypal账上了，这样就没有使用时间限制了。
 
-**注册Vultr(有20$的优惠券 或者 20$的现金)**
+###注册Vultr(有20$的优惠券 或者 20$的现金)
 
 点击
 
