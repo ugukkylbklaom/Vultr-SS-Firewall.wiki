@@ -197,7 +197,7 @@ ssh -i  /Users/.ssh/id_rsa  A@XXXXX
 vi /etc/ssh/sshd_config
 #编辑 config 文件，按i编辑
 
-利用滚轮下翻，确保各条目所示的状态和教程对应(去掉注释#)
+利用滚轮下翻，确保各条目所示的状态和教程对应(去掉注释符号#及注释内容)
 RSAAuthentication      yes  #允许 RSA 认证
 PubkeyAuthentication   yes  #允许公钥认证
 PermitRootLogin        no  #禁止 ROOT 通过SSH登陆
@@ -304,7 +304,7 @@ yum install python-setuptools && easy_install pip; yum install libevent; yum ins
 ##期间需要输入y来确认
 
 vi /etc/shadowsocks.json  
-#按i编辑 (记得把注释内容，#标记，删去)
+#按i编辑 (记得把注释内容(#所标记)删去)
 
 {
     "server":"0.0.0.0",
