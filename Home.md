@@ -50,8 +50,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 **注册、支付：**
 
-1、
-**注册Paypal(有10$的新用户客户体验奖励)**
+### 1、注册Paypal(有10$的新用户客户体验奖励)
 
 以下以带visa标识的信用卡为例，其他卡等同
 
