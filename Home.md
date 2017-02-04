@@ -109,6 +109,10 @@ tail -3 /etc/sudoers
 
 yum install iptables-services
 #安装防火墙
+
+yum install vim
+#安装编辑器vim
+
 ```
 
 ###4、WINdows 按win+R，打开CMD，OS X打开terminal，
@@ -194,7 +198,7 @@ ssh -i  /Users/.ssh/id_rsa  A@XXXXX
 ###7、转回CMD_1或terminal_1
 
 ```
-vi /etc/ssh/sshd_config
+vim /etc/ssh/sshd_config
 #编辑 config 文件，按i编辑
 
 利用滚轮下翻，确保各条目所示的状态和教程对应(去掉注释符号#及注释内容)
@@ -244,7 +248,7 @@ ssh vps
 #输入ssh vps来验证能否登陆A
 ```
 
-###9、设置fail2ban，防止暴力破解
+###9、设置fail2ban，防止暴力破解，返回terminal_1或CMD_1
 
 ```
 sudo su 
@@ -257,7 +261,7 @@ yum install fail2ban
 cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
 #复制配置文件
 
-vi /etc/fail2ban/jail.local
+vim /etc/fail2ban/jail.local
 #按i编辑配置文件
 
 保持默认
@@ -303,7 +307,7 @@ yum install python-setuptools && easy_install pip; yum install libevent; yum ins
 ##gevent，openssl-devel，swig，gcc，M2Crypto，shadowsocks等安装包
 ##期间需要输入y来确认
 
-vi /etc/shadowsocks.json  
+vim /etc/shadowsocks.json  
 #按i编辑 (记得把注释内容(#所标记)删去)
 
 {
@@ -352,7 +356,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/finalspee
 chmod +x /etc/rc.local
 #设置开机启动
 
-vi /etc/rc.local
+vim /etc/rc.local
 #按i编辑，加入一条 sh /etc/init.d/finalspeed
 #然后输入 :wq  保存 退出
 
@@ -401,7 +405,7 @@ sudo ss-bash/ssadmin.sh add port password  limits
 #当10G用完后就会断网，此时fianlspeed中还可以看到ping值但是无法联网
 #你需要估算自己的使用量，在sudo crontab中加入定时命令，定时清空使用量
 
-vi ss-bash/ssadmin.sh
+vim ss-bash/ssadmin.sh
 #修改ss的日志位置，保证日志正常输出
 #找到第71行的run_ssserver函数，修改成下面的样子(第一列#不算)，具体即修改72行，且在73行前加注释符号#
 #run_ssserver () {
@@ -413,7 +417,7 @@ vi ss-bash/ssadmin.sh
 which ssserver
 #找到ssserver的目录
 
-vi ss-bash/sslib.sh
+vim ss-bash/sslib.sh
 #在第24行，有SSSERVER=，查看ssserver的位置是否和上面的一致，
 #如果不同，把等号后面的改成which ssserver显示的内容
 #按 esc 退出编辑，输入:wq 退出保存
