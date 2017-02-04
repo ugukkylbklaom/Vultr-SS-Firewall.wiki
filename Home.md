@@ -327,7 +327,7 @@ sudo ssserver -c /etc/shadowsocks.json -d start --user A; echo 'ssserver -c /etc
 ＃开机启动
 
 iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
-#开放SS中的端口
+#开放SS中的端口，XXXX为刚才所设的"server_port":XXX端口
 
 service iptables save
 #保存iptables的更改
