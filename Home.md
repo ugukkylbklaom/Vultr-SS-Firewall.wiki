@@ -358,7 +358,7 @@ chmod +x /etc/rc.local
 
 vim /etc/rc.local
 #按i编辑，另起一行，加入一条 sh /etc/init.d/finalspeed
-#然后输入 :wq  保存 退出
+#然后按ESC推出，输入 :wq  保存 退出
 
 crontab -e
 #编辑crontab
@@ -368,7 +368,7 @@ crontab -e
 
 sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 #重新启动
-#然后输入 :wq  保存 退出
+#然后按ESC推出，输入 :wq  保存 退出
 
 ```
 
