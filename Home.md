@@ -57,28 +57,24 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 选Paypal是可以避免信用卡盗刷，万一被盗刷，Paypal的赔付速度也是很快的)注册Paypal时选择买家(外币转换手续费不用你支付，由卖家支付)，绑定信用卡 /借记卡，在我的账户中上方可以看到账户状态，显示未认证(找不到的同学用ctrl+f搜索“未认证”)，进行认证，绑定你的信用卡 /借记卡，Palpay会从你的信用卡 /借记卡扣除小额的费用，等2-3天美元账单入账后，你会从入账单中看到4 位数的 code，在Paypal中输入4 位数的 code就认证完成了
 
-绑定完信用卡之后，打客服电话， [https://www.paypal.com/selfhelp/contact/call](https://www.paypal.com/selfhelp/contact/call) 输入自己的动态识别码。接通之后问先客服一些的问题，比如外币消费的币种是什么？外币转换的费用怎么计算？用信用卡的话什么时候记账？用paypal却信用卡被盗刷了怎么办？等等。越详细越专业越好，同时客服会看你的账户状态，有没有什么违规，新用户一般是ok的。你要问的问题都问清楚了后，直接问他，为了客户体验，本人能不能申请一个10$的红包，谢谢。(态度要好，礼貌用语要用足)，如果她同意了，向他询问能否直接打到自己的账户余额，一般都会同意，等10分钟就到Paypal账上了，这样就没有使用时间限制了。
+绑定完信用卡之后，打客服电话，(态度要好，礼貌用语要用足)[https://www.paypal.com/selfhelp/contact/call](https://www.paypal.com/selfhelp/contact/call) 输入自己的动态识别码。接通之后问先客服一些的问题，比如外币消费的币种是什么？外币转换的费用怎么计算？用信用卡的话什么时候记账？用paypal却信用卡被盗刷了怎么办？等等。越详细越专业越好，同时客服会看你的账户状态，有没有什么违规，新用户一般是ok的。你要问的问题都问清楚了后，直接问他，为了客户体验，本人能不能申请一个10$的红包，谢谢。如果她同意了，向他询问能否直接打到自己的账户余额，等10分钟就到Paypal账上了，这样就没有使用时间限制了。一般都会同意，不同意就换个客服再打
 
-###注册Vultr(有20$的优惠券 或者 20$的现金)
+###注册Vultr(20$的现金)
 
 点击
 
 
-[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  暑期优惠链接(可得20$抵用现金)，**推荐**
-
-OR
-
-[http://www.vultr.com/?ref=6892882](http://www.vultr.com/?ref=6892882)   普通推广链接，优惠码：NGINX20 (20美元优惠码，时效1年，使用时，先remove预设的50$新账户优惠码，50$的不划算，只能用2个月，而20$可以用12个月)
+[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  优惠链接(可得20$抵用现金，有效期6个月，过期失效)
 
 进入官网，点sign up 注册
 
 支付方式选择[Palpay](https://paypal.com)(需要预存5$－250$，直接预存Paypal的10$新手奖励）。
 
-**这样一共就有免费的30$，可以用6个月**
+**这样一共就有免费的30$，时效6个月**
 
 ###2、部署：
 
-支付完毕后，回到Vulrt的界面，点击右侧的＋号，deploy一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择CentOS 7，套餐选5$一个月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，然后你注册的邮箱可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
+支付完毕后，回到Vulrt的界面，点击右侧的＋号，deploy一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择**CentOS 7**，套餐选5$一个月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，然后你注册的邮箱可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
 
 
 设置安全措施：(MAC)，WIN上可以使用Putty，下载链接 [https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)   beta 0.6  For Windows on Intel x86，MD5：ba78410702f0cc8453da1afbb2a8b670
