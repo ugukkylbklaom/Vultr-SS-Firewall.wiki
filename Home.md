@@ -153,10 +153,10 @@ chmod 700 ~/.ssh
 chmod 600 /user/.ssh /id_rsa 
 #对私钥赋予 600 的权限
 
-＃上传公钥(/user/.ssh /id_rsa.pub)到VPS
+＃上传公钥(/user/.ssh /id_rsa.pub)到VPS，下列方法为MAC下，系统为OS X。如果windows上没有ssh-copy-id这个脚本，可以用https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983，或者靠Putty上传id_rsa.pub
 
 brew install ssh-copy-id
-#安装ssh-copy-id工具，如果windows上没有ssh-copy-id这个脚本，可以用https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983
+#安装ssh-copy-id工具
 
 ssh-copy-id -i /user/.ssh /id_rsa.pub A@IP_address
 #把公钥 /user/.ssh /id_rsa.pub
