@@ -66,7 +66,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 [http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  优惠链接(可得20$抵用现金，有效期6个月，过期失效)
 
-进入官网，点sign up 注册
+进入官网，点Creat Account注册(请无视get $100 for free，那活动是冲$100送$100)
 
 支付方式选择[Palpay](https://paypal.com)(需要预存5$－250$，直接预存Paypal的10$新手奖励）。
 
