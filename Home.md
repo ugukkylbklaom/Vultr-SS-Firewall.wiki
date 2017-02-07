@@ -113,7 +113,7 @@ yum install vim
 
 ###4、WINdows 按win+R，打开CMD，OS X打开terminal，
 
-**此是CMD_2或terminal_2，为A账户设置SSH Key**
+**此是CMD_2或terminal_2，为A账户设置SSH Key,WIN用户靠Putty上传，代码应该差不多，密钥格式可能要改改**
 ```
 ssh-keygen -t rsa
 #在本地生成SSH Key 密钥
@@ -153,7 +153,9 @@ chmod 700 ~/.ssh
 chmod 600 /user/.ssh /id_rsa 
 #对私钥赋予 600 的权限
 
-＃上传公钥(/user/.ssh /id_rsa.pub)到VPS，下列方法为MAC下，系统为OS X。如果windows上没有ssh-copy-id这个脚本，可以用https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983，或者靠Putty上传id_rsa.pub
+＃上传公钥(/user/.ssh /id_rsa.pub)到VPS，下列方法为MAC下，系统为OS X。
+#如果windows上没有ssh-copy-id这个脚本，可以用
+#https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983，或者靠Putty上传id_rsa.pub
 
 brew install ssh-copy-id
 #安装ssh-copy-id工具
