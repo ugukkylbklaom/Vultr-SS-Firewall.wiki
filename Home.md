@@ -97,8 +97,7 @@ passwd A
 #为A设置密码，输入两次,此时ROOT账户和非ROOT账户都设置成功了，
 #在ROOT账户下可利用su A转到非ROOT账户
 
-echo -e "\nA ALL=(ALL) ALL\n" >> /etc/sudoers
-tail -3 /etc/sudoers
+echo -e "\nA ALL=(ALL) ALL\n" >> /etc/sudoers; tail -3 /etc/sudoers
 #赋予A sudo 权限
 #在A账户下利用 sudo su 可以转到ROOT账户
 #利用control+D来推出账户
@@ -126,7 +125,7 @@ Enter file in which to save the key (/user/.ssh/id_rsa):
 Created directory '/user/.ssh '
  
 Enter passphrase (empty for no passphrase):
-＃输入调用私钥时需要的密码
+#输入调用私钥时需要的密码
  
 Enter same passphrase again:
 #确认密码
@@ -153,7 +152,7 @@ chmod 700 ~/.ssh
 chmod 600 /user/.ssh /id_rsa 
 #对私钥赋予 600 的权限
 
-＃上传公钥(/user/.ssh /id_rsa.pub)到VPS，下列方法为MAC下，系统为OS X。
+#上传公钥(/user/.ssh /id_rsa.pub)到VPS，下列方法为MAC下，系统为OS X。
 #如果windows上没有ssh-copy-id这个脚本，可以用
 #https://gist.github.com/ceilfors/fb6908dc8ac96e8fc983，或者靠Putty上传id_rsa.pub
 
@@ -215,11 +214,11 @@ service iptables start #直接启动 iptables 服务
 
 iptables -A INPUT -p tcp --dport XXXX -j ACCEPT
 iptables -I OUTPUT -p tcp --sport XXXX -j ACCEPT
-#开放刚才改掉的端口，以免以后无法登陆A账户和ROOT账户
+#开放刚才改掉的端口，以免以后无法登陆A账户和ROOT账户，XXX表示之前设置的端口
 
 service iptables save  #保存
 
-＃iptables命令示例
+#iptables命令示例
 #Iptables -D INPUT 5    #删除INPUT 中第五条规则
 #Iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
 
@@ -250,7 +249,7 @@ ssh vps
 
 ```
 sudo su 
-＃输密码，转回ROOT
+#输密码，转回ROOT
 
 rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 yum install fail2ban
@@ -321,8 +320,8 @@ vim /etc/shadowsocks.json
 # ESC退出  :wq保存
 
 sudo ssserver -c /etc/shadowsocks.json -d start --user A; echo 'ssserver -c /etc/shadowsocks.json -d start' >> /etc/rc.local
-＃用ssuser这个用户来运行ss 
-＃开机启动
+#用ssuser这个用户来运行ss 
+#开机启动
 
 iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
 #开放SS中的端口，XXXX为刚才所设的"server_port":XXX端口
