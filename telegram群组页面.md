@@ -1,7 +1,7 @@
 ###Telegram频道(购买专用)
 进channel请保持在线，群主会在telegram上联系你
 
-[https://telegram.me/yourownSS](https://telegram.me/yourownSS)
+[https://telegram.me/YourOwnShadowsocks](https://telegram.me/YourOwnShadowsocks)
 
 ---
 ###Telegram 下载
