@@ -153,10 +153,14 @@ PermitEmptyPasswords               no           #禁止空密码登陆，第79�
 PasswordAuthentication             no           #禁止密码登陆，第80行
 ChallengeResponseAuthentication    no           #禁止使用任何的密码登陆，第84行
 
-按 esc 退出编辑，输入:wq  #保存并退出 sshd_config
+按 esc 退出编辑，输入:wq  
+#保存并退出 sshd_config
 
-chkconfig iptables on #将 iptables 加入到系统服务，随系统启动而启动
-service iptables start #直接启动 iptables 服务
+chkconfig iptables on 
+#将 iptables 加入到系统服务，随系统启动而启动
+
+service iptables start 
+#直接启动 iptables 服务
 
 iptables -A INPUT -p tcp --dport XXXX -j ACCEPT
 iptables -I OUTPUT -p tcp --sport XXXX -j ACCEPT
