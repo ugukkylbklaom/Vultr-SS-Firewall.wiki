@@ -3,7 +3,6 @@
 ### **[原创]一整套翻墙方案，翻墙，速度，安全，面面俱到**
 
 ---
-keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows"
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 ---
 
@@ -20,9 +19,8 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 1. 支持手机，电脑等各种终端
 
 1. vultr支持设置快照(free)，IP被封后只要用快照覆盖，主机IP就会变了
-
-**如嫌麻烦，可[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2)购买，或者[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留下邮箱**
 ---
+
 需要准备的材料有：
 
 1、一张信用卡或者带银联标识的借记卡
@@ -34,6 +32,10 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 1. [OS X 系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)
 
 1. [WIN系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/WIN%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)
+
+---
+
+**如嫌麻烦，可[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2)购买，或者[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留下邮箱**
 
 ---
 **欢迎转载，请附上链接**
