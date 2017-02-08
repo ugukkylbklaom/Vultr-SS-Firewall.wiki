@@ -6,13 +6,7 @@
 keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows"
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 ---
-**欢迎转载，请附上链接**
 
-**https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki**
-
-**如有不清楚或出现错误，请[在此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留言，记得附上错误的相关信息**
-
----
 本超速科学上网教程可以：
 
 1. 0障碍 番羽 土啬
@@ -40,6 +34,13 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 1. [OS X 系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)
 
 1. [WIN系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/WIN%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)
+
+---
+**欢迎转载，请附上链接**
+
+**https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki**
+
+**如有不清楚或出现错误，请[在此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留言，记得附上错误的相关信息**
 
 ---
 本文hash_1：vsFYF^*g7g*^R*G(G*F%^DIGOUGe^&$%&bKBUY
