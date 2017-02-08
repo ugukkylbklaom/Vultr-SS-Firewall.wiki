@@ -54,6 +54,10 @@ yum install iptables-services
 yum install vim
 #安装编辑器vim
 
+rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+#把vps时间设定成北京时间
+#用命令 date 查看
+
 ```
 
 ###4、客户端操作：另开一个terminal_2，
@@ -235,9 +239,8 @@ findtime  = 600
 # "maxretry" is the number of failures before a host get banned.
 maxretry = 3
 
-##把dest=root改成dest=XXXX，因为刚才把端口22改成了XXXX
-
-[ssh-iptables]
+#找到[sshd]
+#改成下面，把dest=root改成dest=XXXX，因为刚才把端口22改成了XXXX
 
 enabled  = true
 filter   = sshd
