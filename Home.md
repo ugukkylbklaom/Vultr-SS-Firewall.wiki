@@ -35,7 +35,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 
 ---
 
-**教程正式开始：**
+# 教程正式开始：
 
 1. [OS X 系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)
 
