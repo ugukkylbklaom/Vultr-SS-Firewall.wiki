@@ -31,18 +31,7 @@ keywords="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC
 ---
 需要准备的材料有：
 
-1、一张支持美元$的信用卡或普通信用卡或者普通带银联标识的借记卡
-
----------------
-本教程的VPS服务商以Vultr为例，系统为Centos 7 64位，python 2.7.8。最终效果为能够跑满用户的本地带宽，10M的网速表现为流程观看Youtube 1080P，无暂停。主要步骤为：
-
-1、注册Vultr，选择支付方式，选定套餐5$每月，每月1000G的流量，部署VPS
-
-2、建立防火墙，设置非ROOT账户(一下简称A)，赋予sudo权限，禁止ROOT账户用密码，用凭证(SSH Key)登陆等措施。最终实现用SSH Key登陆A，必要时可用```sudo su```转到ROOT账户，确保自己vps的安全。
-
-3、在VPS和本地电脑上部署shadowsocks(用来科学上网)
-
-4、在VPS和本地电脑上部署Finaspeed(用来加速)
+1、一张信用卡或者带银联标识的借记卡
 
 ---
 
