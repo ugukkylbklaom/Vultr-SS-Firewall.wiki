@@ -306,8 +306,8 @@ OS X ShadowsocksX: 2.6.3.dmg
 VPS端安装FS
 
 ```
-wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/finalspeed/master/install_fs.sh && bash install_fs.sh; tail -f /fs/server.log
-#一键安装
+rm -f install_fs.sh; wget https://raw.githubusercontent.com/DonQvixote/FinalSpeed/master/install_fs.sh; chmod +x install_fs.sh; ./install_fs.sh 2>&1 | tee install.log
+#一键安装，需要按y确认
 #查看日志，如果有success字样则表示成功安装。按ctrl+c退出
 
 chmod +x /etc/rc.local
