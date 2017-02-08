@@ -1,3 +1,5 @@
+# 如嫌麻烦，可[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2)购买，或者[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留下邮箱
+
 **注册、支付：**
 
 ### 1、注册Paypal(有10$的新用户客户体验奖励)
