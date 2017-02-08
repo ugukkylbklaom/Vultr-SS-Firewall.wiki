@@ -130,7 +130,7 @@ chattr +i /home/A/.ssh
 
 ###6、新建一个terminal_3
 
-检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的terminal
+检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的terminal_1
 
 ```
 ssh -i  /Users/.ssh/id_rsa  A@XXXXX
