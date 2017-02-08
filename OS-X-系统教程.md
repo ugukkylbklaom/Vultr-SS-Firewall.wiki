@@ -148,9 +148,9 @@ vim /etc/ssh/sshd_config
 利用滚轮下翻，确保各条目所示的状态和下面对应(去掉注释符号#及注释内容)
 
 将 #Port 22改为                    Port XXXX    #改默认端口为XXX，XXX为数字，第18行
+PermitRootLogin                    no           #禁止 ROOT 通过SSH登陆，第50行
 RSAAuthentication                  yes          #允许 RSA 认证，第55行
 PubkeyAuthentication               yes          #允许公钥认证，第56行
-PermitRootLogin                    no           #禁止 ROOT 通过SSH登陆，第50行
 PermitEmptyPasswords               no           #禁止空密码登陆，第79行
 PasswordAuthentication             no           #禁止密码登陆，第80行
 ChallengeResponseAuthentication    no           #禁止使用任何的密码登陆，第84行
