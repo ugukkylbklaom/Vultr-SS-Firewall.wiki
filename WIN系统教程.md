@@ -202,6 +202,8 @@ ssh vps
 
 ###9、服务器端操作：返回terminal_1
 
+设置fail2ban，防止暴力破解
+
 ```
 sudo su 
 #输密码，转回ROOT，密码在第3步中已设置
