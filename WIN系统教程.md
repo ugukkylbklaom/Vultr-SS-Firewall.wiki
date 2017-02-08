@@ -270,10 +270,12 @@ vim /etc/shadowsocks.json
 
 {
     "server":"0.0.0.0",
-    "server_port":XXX,#自定义，不能和第7步中的端口一样
+    "server_port":XXX,
+    #自定义端口，不能和第7步中的端口一样
     "local_address":"127.0.0.1",
     "local_port":1080,
-    "password":"*****",#自定义，必须超过8位，包含0-9,a-z,A-Z,各种％＊&字符
+    "password":"*****",
+    #自定义密码，必须超过8位，包含0-9,a-z,A-Z,各种％＊&字符
     "timeout":300,
     "method":"aes-256-cfb",
     "fast_open": false
