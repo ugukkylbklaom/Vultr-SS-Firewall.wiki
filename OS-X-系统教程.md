@@ -320,21 +320,7 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 
 ```
 
-###13、电脑端安装FS(内含OS X和WIN)以及使用教程
-
-新建一文件夹，名字自己取，下载到此文件夹中
-
-下载地址
-
-[https://codeload.github.com/91yun/finalspeed/zip/master](https://codeload.github.com/91yun/finalspeed/zip/master)
-
-使用教程，照此教程设置shadowsocks和finalspeed，简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
-
-[https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html](https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html)
-
-按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
-
-###14、服务器端操作：terminal_1
+###13、服务器端操作：terminal_1
 
 在VPS上进行流量统计
 
@@ -384,11 +370,10 @@ sudo crontab -e
 sudo ss-bash/ssadmin.sh restart
 #重新启动ss-bash
 
-sudo ss-bash/ssadmin.sh help
-#具体用法见此命令
-
-#设置开机启动  vi /etc/rc.local  按i进入insert编辑
-#可以看到有刚才让SS开机启动的命令，你可以在它前面加#注释掉
+vim /etc/rc.local  
+#设置开机启动  
+#按i进入insert编辑
+#可以看到第10步中让SS开机启动的命令，你可以在它前面加#注释掉
 #加一句 sudo ss-bash/ssadmin.sh start  让ss-bash开机启动
 #按ESC  :wq 退出并保存
 
@@ -399,7 +384,22 @@ sudo ss-bash/ssadmin.sh help
 
 ```
 
-**一些常用的命令**
+###14、电脑端安装FS(内含OS X和WIN)以及使用教程
+
+新建一文件夹，名字自己取，下载到此文件夹中
+
+下载地址
+
+[https://codeload.github.com/91yun/finalspeed/zip/master](https://codeload.github.com/91yun/finalspeed/zip/master)
+
+使用教程，照此教程设置shadowsocks和finalspeed，简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
+
+[https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html](https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html)
+
+按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
+
+
+**一些常用的命令(参考)**
 ```
 ifconfig eth0
 #查阅vps的ip
