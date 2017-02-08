@@ -164,7 +164,7 @@ chkconfig iptables on
 service iptables start 
 #直接启动 iptables 服务
 
-iptables -A INPUT -p tcp --dport XXXX -j ACCEPT
+iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
 iptables -I OUTPUT -p tcp --sport XXXX -j ACCEPT
 #开放刚才改掉的端口，以免以后无法登陆A账户和ROOT账户，XXX表示之前设置的端口
 
@@ -175,8 +175,8 @@ service sshd restart
 ##重启 SSH
 
 #iptables命令示例
-#Iptables -D INPUT 5    #删除INPUT 中第五条规则
-#Iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
+#iptables -D INPUT 5    #删除INPUT 中第五条规则
+#iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
 ```
 
 ###8、客户端操作：回到terminal_2
@@ -418,8 +418,8 @@ pip show shadowsocks
 sh /fs/restart.sh; tail -f -n 20 /fs/server.log
 #重启＋查看日志最后20行
 
-Iptables -D INPUT X #删除INPUT 
-Iptables -I INPUT X  #新建规则插入到第六6条
+iptables -D INPUT X #删除INPUT 
+iptables -I INPUT X  #新建规则插入到第六6条
 iptables -A INPUT -p all -j REJECT
 
 sudo ssserver -c /etc/shadowsocks.json  -d stop #停止SS 
