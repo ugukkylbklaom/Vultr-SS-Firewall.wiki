@@ -27,7 +27,7 @@
 
 支付完毕后，回到Vulrt的界面，点击右侧的＋号，部署(deploy)一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择**CentOS 7**，套餐选5$一个月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，点击该VPS，进入管理页面，可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
 
-### 下载PuTTY到本地，并安装，用来登陆vps
+### 下载PuTTY到本地，并安装，用来登陆vps，PuTTY支持复制黏贴
 
 下载链接 [https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe) beta 0.6 For Windows on Intel x86
 
@@ -37,8 +37,8 @@ MD5：ba78410702f0cc8453da1afbb2a8b670
 ###3、服务器端操作：打开PuTTY1
 
 ```
-ssh root@IP_address
-#利用SSH登陆 ROOT账户，然后输入yes，输入密码，密码在此台vps管理页面的Password:
+在框内填写VPS的IP地址，端口为默认的22，按打开(open)，输入root
+#利用PuTTY登陆 ROOT账户，输入密码，密码在此台vps管理页面的Password:
 #后面两个正方形，点击＝复制密码
 #当光标变成[ROOT@vultr ~]就说明当前你用ROOT账户登录VPS成功，
 #通过@vultr 前的字母来判定当前是哪个账户
@@ -67,69 +67,29 @@ rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 
 ```
 
-###4、客户端操作：另开一个PuTTY2，
+###4、客户端操作：下载密钥生成器[puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe)
 
 为A账户设置SSH Key
 
+MD5: d7c4f999b973655b3542fc1f3864717e
+
 ```
-ssh-keygen -t rsa
-#在本地生成SSH Key 密钥
 
-Generating public/private rsa key pair.
- 
-Enter file in which to save the key (/user/.ssh/id_rsa):
-#回车，路径默认为括号中的内容
- 
-Created directory '/user/.ssh '
- 
-Enter passphrase (empty for no passphrase):
-#输入调用私钥时需要的密码
- 
-Enter same passphrase again:
-#确认密码
- 
-Your identification has been saved in /user/.ssh /id_rsa. #私钥 地址
-Your public key has been saved in /user/.ssh /id_rsa.pub. #公钥 地址
-The key fingerprint is:
-05:71:53:92:96:ba:53:20:55:15:7e:5d:59:85:32:e4 root@test
-The key's randomart image is:
-+--[ RSA 2048]----+
-| o o ..      	|
-| . o oo.+ .  	|
-| o.+... =    	|
-| ...o        	|
-| o S         	|
-| .             | 
-|             	|
-|             	|
-+-----------------+
+安装完puttygen后，右下角填1024，点击生成(Generate)，同时在空白处晃动鼠标直到结束。最上面的一大串是公钥
 
-chmod 700 ~/.ssh
-#对~/.ssh设置700权限，这里不赘述权限相关的内容，有兴趣的同学可以自己查资料
+点击保存私钥(Save Private Key),是(Y)，命名为key，选择一个文件夹保存，要记住这个地址
 
-chmod 600 /user/.ssh /id_rsa 
-#对私钥赋予 600 的权限，user是自己电脑的用户名
-
-brew install ssh-copy-id
-#安装ssh-copy-id工具
-
-ssh-copy-id -i /user/.ssh /id_rsa.pub A@IP_address
-#把公钥 /user/.ssh /id_rsa.pub
-#上传到账户 A 中的 /home/A/.ssh/authorized_keys
- 
-The authenticity of host 'XXXXXX (XXXXXXX)' can't be established.
-RSA key fingerprint is XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-Are you sure you want to continue connecting (yes/no)? #输入yes
-
-Warning: Permanently added 'XXXXXXXX' (RSA) to the list of known hosts. user@XXXXXXXX's password:  Now try logging into the machine, with "ssh 'user@XXXXXX'", and check in: 
-~/.ssh/authorized_keys  to make sure we haven't added extra keys that you weren't expecting.
 ```
 
 ###5、服务器端操作：回到PuTTY1
 
-设置服务器端公钥的权限
+设置服务器端公钥，并限制其权限
 
 ```
+vim ~/home/A/.ssh/authorized_keys
+#设置公钥文件，按i编辑，把puttygen生成的公钥整个复制过来
+#按esc键，输入:wq，退出并保存
+
 chmod 400 /home/A/.ssh/authorized_keys
 #将authorized_keys 的权限设置为对拥有者只读，其他用户没有任何权限
  
@@ -141,14 +101,18 @@ chattr +i /home/A/.ssh
 #防止重命名 ~/.ssh ，然后新建新的 ~/.ssh 目录和 authorized_keys 文件 攥改密码
 ```
 
-###6、新建一个PuTTY3
+###6、另开一个PuTTY2
 
-检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的PuTTY1
+检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的PuTTY1。
 
-```
-ssh -i  /Users/.ssh/id_rsa  A@XXXXX
-#尝试登陆，若成功就关闭PuTTY3
-```
+在地址栏里填写VPS的IP，点击左侧的Connection-Data,在自动登录(Auto-login username)里填写账户名A
+
+点击左侧的SSH-Auth，点击右侧Browse，地址为第四步中保存的地址，添加私钥
+
+点击左侧的Session，点击右侧中间的Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
+
+以后使用只要点击Load，之后open
+
 
 ###7、服务器端操作：回到PuTTY1
 
@@ -190,26 +154,9 @@ service sshd restart
 #iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
 ```
 
-###8、客户端操作：回到PuTTY2
+###8、客户端操作：新建PuTTY2，修改登录端口
 
-在本机设置 config 文件方便 SSH-Key 登陆
-
-```
-vi ~/.ssh/config  
-#在私钥所在的.ssh 文件夹内新建一个 config 文件
- 
-按 i 编辑，复制以下内容
-Host          vps                       #这个名字随意，感觉像调用函数
-HostName      IP_address                #IP 地址，即VPS的域名
-Port          XXXXX                     #服务器端开放的 ssh 端口，第 7 步中改的端口
-User          A                         #登录的用户名
-IdentityFile  ~/.ssh/ id_rsa            #使用的密钥文件密钥文件，本地私钥地址
-
-按 esc 退出编辑，输入:wq 退出并保存。
-
-ssh vps
-#输入ssh vps来验证能否登陆A，若成功登陆则关闭PuTTY2
-```
+点load，把port改成你修改的XXX，点Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
 
 ###9、服务器端操作：返回PuTTY1
 
