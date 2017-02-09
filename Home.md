@@ -23,9 +23,9 @@
 
 ---
 
-需要准备的材料有：
+需要准备的材料有：                                                # 教程正式开始：
 
-1、一张信用卡或者带银联标识的借记卡
+1、一张信用卡或者带银联标识的借记卡        1. [OS X 系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)                                1. [WIN系统教程](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/WIN%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B)
 
 ---
 
