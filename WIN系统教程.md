@@ -27,7 +27,14 @@
 
 支付完毕后，回到Vulrt的界面，点击右侧的＋号，部署(deploy)一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择**CentOS 7**，套餐选5$一个月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，点击该VPS，进入管理页面，可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
 
-###3、服务器端操作：打开terminal_1
+### 下载PuTTY，用来登陆vps
+
+下载链接 [https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe) beta 0.6 For Windows on Intel x86
+
+MD5：ba78410702f0cc8453da1afbb2a8b670
+
+
+###3、服务器端操作：打开PuTTY1
 
 ```
 ssh root@IP_address
@@ -60,7 +67,7 @@ rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 
 ```
 
-###4、客户端操作：另开一个terminal_2，
+###4、客户端操作：另开一个PuTTY2，
 
 为A账户设置SSH Key
 
@@ -118,7 +125,7 @@ Warning: Permanently added 'XXXXXXXX' (RSA) to the list of known hosts. user@XXX
 ~/.ssh/authorized_keys  to make sure we haven't added extra keys that you weren't expecting.
 ```
 
-###5、服务器端操作：回到terminal_1
+###5、服务器端操作：回到PuTTY1
 
 设置服务器端公钥的权限
 
@@ -134,16 +141,16 @@ chattr +i /home/A/.ssh
 #防止重命名 ~/.ssh ，然后新建新的 ~/.ssh 目录和 authorized_keys 文件 攥改密码
 ```
 
-###6、新建一个terminal_3
+###6、新建一个PuTTY3
 
-检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的terminal_1
+检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的PuTTY1
 
 ```
 ssh -i  /Users/.ssh/id_rsa  A@XXXXX
-#尝试登陆，若成功就关闭terminal_3
+#尝试登陆，若成功就关闭PuTTY3
 ```
 
-###7、服务器端操作：回到terminal_1
+###7、服务器端操作：回到PuTTY1
 
 ```
 vim /etc/ssh/sshd_config
@@ -183,7 +190,7 @@ service sshd restart
 #iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
 ```
 
-###8、客户端操作：回到terminal_2
+###8、客户端操作：回到PuTTY2
 
 在本机设置 config 文件方便 SSH-Key 登陆
 
@@ -201,10 +208,10 @@ IdentityFile  ~/.ssh/ id_rsa            #使用的密钥文件密钥文件，本
 按 esc 退出编辑，输入:wq 退出并保存。
 
 ssh vps
-#输入ssh vps来验证能否登陆A，若成功登陆则关闭terminal_2
+#输入ssh vps来验证能否登陆A，若成功登陆则关闭PuTTY2
 ```
 
-###9、服务器端操作：返回terminal_1
+###9、服务器端操作：返回PuTTY1
 
 设置fail2ban，防止暴力破解
 
@@ -255,7 +262,7 @@ sudo service fail2ban restart
 #重启 fail2ban
 ```
 
-###10、服务器端操作：terminal_1
+###10、服务器端操作：PuTTY1
 
 VPS端安装Shadowsocks
 
@@ -301,7 +308,7 @@ OS X ShadowsocksX: 2.6.3.dmg
 
 [https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
 
-###12、服务器端操作：terminal_1
+###12、服务器端操作：PuTTY1
 
 VPS端安装FS
 
@@ -329,7 +336,7 @@ sh /etc/init.d/finalspeed start; tail -f /fs/server.log
 
 ```
 
-###13、服务器端操作：terminal_1
+###13、服务器端操作：PuTTY1
 
 在VPS上进行流量统计
 
