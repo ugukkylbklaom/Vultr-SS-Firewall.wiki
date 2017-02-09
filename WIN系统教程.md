@@ -73,13 +73,9 @@ rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 
 MD5: d7c4f999b973655b3542fc1f3864717e
 
-```
-
 安装完puttygen后，右下角填1024，点击生成(Generate)，同时在空白处晃动鼠标直到结束。最上面的一大串是公钥
 
 点击保存私钥(Save Private Key),是(Y)，命名为key，选择一个文件夹保存，要记住这个地址
-
-```
 
 ###5、服务器端操作：回到PuTTY1
 
