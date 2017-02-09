@@ -152,7 +152,7 @@ service sshd restart
 
 ###8、客户端操作：新建PuTTY2，修改登录端口
 
-点load，把port改成第七步中你修改的XXX，点Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
+点load，把port栏的22改成第七步中你修改的XXX，点Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
 
 ###9、服务器端操作：返回PuTTY1
 
