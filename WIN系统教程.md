@@ -103,7 +103,7 @@ chattr +i /home/A/.ssh
 
 在地址栏里填写VPS的IP，点击左侧的Connection-Data,在自动登录(Auto-login username)里填写账户名A
 
-点击左侧的SSH-Auth，点击右侧Browse，地址为第四步中保存的地址，添加私钥
+点击左侧的SSH-Auth，点击右侧Browse，私钥地址为第四步中保存的地址，添加私钥
 
 点击左侧的Session，点击右侧中间的Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
 
