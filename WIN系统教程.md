@@ -15,13 +15,13 @@
 点击
 
 
-[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  优惠链接(可得20$抵用现金，有效期6个月，过期失效)
+[http://www.vultr.com/?ref=6917132-3B](http://www.vultr.com/?ref=6917132-3B)  优惠链接(可得20$抵用现金，有效期一年，过期失效)
 
 进入官网，点Creat Account注册(请无视get $100 for free，那活动是冲$100送$100)
 
-支付方式选择[Palpay](https://paypal.com)(需要预存5$－250$，直接预存Paypal的10$新手奖励）。
+支付方式选择[Palpay](https://paypal.com)(需要预存5$，直接预存Paypal的10$新手奖励）。
 
-**这样一共就有免费的30$，时效6个月**
+**这样一共就有免费的30$，可以免费用6个月**
 
 ###2、部署：
 
