@@ -69,9 +69,11 @@ rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 
 ```
 
-###4、客户端操作：下载密钥生成器[puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe)
+###4、客户端操作：下载密钥生成器puttygen.exe
 
 为A账户设置SSH Key
+
+下载地址 [https://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe](https://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe)
 
 MD5: d7c4f999b973655b3542fc1f3864717e
 
