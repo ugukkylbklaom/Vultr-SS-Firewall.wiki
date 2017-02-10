@@ -250,6 +250,7 @@ service iptables save
 本机上新建一文件夹，文件名自己取。以下2选一，下到新建文件夹中
 
 Windows 7 or above: 2.5.6.zip
+
 [https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
 
 ###12、服务器端操作：PuTTY1
