@@ -29,7 +29,9 @@
 
 ### 下载PuTTY到本地，并安装，用来登陆vps，PuTTY支持复制黏贴
 
-下载链接 [https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe) beta 0.6 For Windows on Intel x86
+PuTTY beta 0.6 For Windows on Intel x86
+
+下载链接 [https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe) 
 
 MD5：ba78410702f0cc8453da1afbb2a8b670
 
@@ -101,7 +103,7 @@ chattr +i /home/A/.ssh
 
 检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的PuTTY1。
 
-在地址栏里填写VPS的IP，点击左侧的Connection-Data,在自动登录(Auto-login username)里填写账户名A
+在地址栏里填写VPS的IP，点击左侧的Connection-Data,在右侧的自动登录(Auto-login username)里填写账户名A
 
 点击左侧的SSH-Auth，点击右侧Browse，私钥地址为第四步中保存的地址，添加私钥
 
@@ -247,9 +249,8 @@ service iptables save
 
 本机上新建一文件夹，文件名自己取。以下2选一，下到新建文件夹中
 
-OS X ShadowsocksX: 2.6.3.dmg
-
-[https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
+Windows 7 or above: 2.5.6.zip
+[https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
 
 ###12、服务器端操作：PuTTY1
 
