@@ -409,6 +409,7 @@ cd ~/Desktop/finalspeed
 
 sudo java -jar finalspeed_client.jar
 #启动finalspeed
+#输入你电脑的开机密码，记住不要更新FS
 
 ```
 
