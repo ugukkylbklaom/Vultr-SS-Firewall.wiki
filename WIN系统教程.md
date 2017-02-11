@@ -357,7 +357,7 @@ vim /etc/rc.local
 
 假设服务器IP为10.10.10.10,finalspeed端口为默认150,Shadowsocks端口为8989.
 
-. 运行FinalSpeed客户端,填写服务器地址 10.10.10.10 .
+. 运行FinalSpeed客户端,填写服务器地址 10.10.10.10,点击设置带宽，弹出对话框，填写，点确定
 
 ![](https://web.archive.org/web/20160603233752im_/http://www.ip4a.com/upload/image/20160315/1457984343009039613.jpg)
 
