@@ -445,7 +445,7 @@ cd ~/Desktop/finalspeed
 sudo java -jar finalspeed_client.jar
 ```
 
-按command+s保存，文件名自己取，保存到Application(应用)里面。你可以按F4查看到，把生成的.app文件拖到Docker，参照SS的开机启动依样画葫芦。
+点击右上角的RUN(三角形)，按command+s保存，文件名自己取，保存到Application(应用)里面。你可以按F4查看到，把生成的.app文件拖到Docker，参照SS的开机启动依样画葫芦。
 
 
 **一些常用的命令(参考)**
