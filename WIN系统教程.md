@@ -349,7 +349,7 @@ vim /etc/rc.local
 
 ###14、电脑端安装FS以及使用教程
 
-新建一文件夹，名字自己取，下载到此文件夹中
+下载到桌面
 
 下载地址  [Finalspeed 1.0.exe](https://github.com/91yun/finalspeed/raw/master/finalspeed_install1.0.exe)
 
