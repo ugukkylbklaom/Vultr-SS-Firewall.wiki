@@ -393,7 +393,7 @@ vim /etc/rc.local
 
 ```
 
-###14、电脑端安装FS以及使用教程
+###14、电脑端安装FS以及使用教程，永远不要更新FS
 
 下载到桌面
 
@@ -428,6 +428,23 @@ sudo java -jar finalspeed_client.jar
 
 
 按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
+
+###15、设置SS开机启动和FS一键启动 (可选，仅供方便)
+
+. 先把SS和FS都关闭
+
+. 把Shadowsocks拖到Docker上，双击启动，右键Options(操作)-Open at login(开机启动)，SS开机启动就设置成功了
+
+. 按F4在“其他”里找到Automator(图标是机器人)，点击，键盘按command+N，选择第一行第二个Application，点击choose(选择)
+
+. 点击左侧的Utilities，双击"Run Shell Script"，右边弹出对话框，里面显示cat，删去，黏贴上下面的命令(地址参见第14步)
+
+```
+cd ~/Desktop/finalspeed  
+sudo java -jar finalspeed_client.jar
+```
+
+按command+s保存，文件名自己取，保存到Application(应用)里面。你可以把生成的.app文件拖到Docker，参照SS的开机启动依样画葫芦。
 
 
 **一些常用的命令(参考)**
