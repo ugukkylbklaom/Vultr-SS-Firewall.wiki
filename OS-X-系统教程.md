@@ -455,6 +455,4 @@ sudo ssserver -c /etc/shadowsocks.json  -d stop #停止SS
 ---
 **shadowsocks桌面端下载**
 
-OS X ShadowsocksX: 2.6.3.dmg
-
-[https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
+[OS X ShadowsocksX: 2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
