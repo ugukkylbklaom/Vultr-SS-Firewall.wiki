@@ -351,13 +351,23 @@ vim /etc/rc.local
 
 新建一文件夹，名字自己取，下载到此文件夹中
 
-下载地址
+下载地址  [Finalspeed 1.0.exe](https://github.com/91yun/finalspeed/raw/master/finalspeed_install1.0.exe)
 
-[https://codeload.github.com/91yun/finalspeed/zip/master](https://codeload.github.com/91yun/finalspeed/zip/master)
+简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
 
-使用教程，照此教程设置shadowsocks和finalspeed，简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
+假设服务器IP为10.10.10.10,finalspeed端口为默认150,Shadowsocks端口为8989.
 
-[https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html](https://web.archive.org/web/20160603233752/http://www.ip4a.com/t/513.html)
+. 运行FinalSpeed客户端,填写服务器地址 10.10.10.10 .
+
+![](https://web.archive.org/web/20160603233752im_/http://www.ip4a.com/upload/image/20160315/1457984343009039613.jpg)
+
+. 点击添加,增加加速端口,加速端口为ss端口8989,如果为其他端口,请相应修改,本地端口任意,这里是2000 .
+
+![](https://web.archive.org/web/20160603233752im_/http://www.ip4a.com/upload/image/20160315/1457984343386082282.jpg)
+
+. 打开ss客户端,添加服务器,服务器IP为127.0.0.1,服务器端口为加速端口对应的本地端口,这里是2000,然后设置你的ss密码,加密方式.
+
+![](https://web.archive.org/web/20160603233752im_/http://www.ip4a.com/upload/image/20160315/1457984343795054547.jpg)
 
 按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
 
