@@ -401,10 +401,11 @@ vim /etc/rc.local
 
 简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
 
-. 下载完成后解压，把解压出来的文件夹取名为finalspeed
+. 下载完成后解压，把解压出来的文件夹改名为finalspeed
 ```
 cd ~/Desktop/finalspeed
-#用 cd 命令前往所在文件夹
+#用 cd 命令前往所在文件夹，因为下载地址是桌面所以用/Desktop
+#若地址有更改则~/更改后的地址/finalspeed
 
 sudo java -jar finalspeed_client.jar
 #启动finalspeed
