@@ -430,7 +430,7 @@ sudo java -jar finalspeed_client.jar
 
 按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
 
-###15、设置SS开机启动和FS一键启动 (可选，仅供方便)
+###15、设置SS开机启动和FS开机启动 (可选，仅供方便)
 
 . 先把SS和FS都关闭
 
@@ -438,13 +438,15 @@ sudo java -jar finalspeed_client.jar
 
 . 按F4在“其他”里找到Automator(图标是机器人)，点击，键盘按command+N，选择第一行第二个Application，点击choose(选择)
 
-. 点击左侧的Utilities，双击"Run AppleScript"，右边弹出对话框，复制，黏贴上下面的命令(参见第14步)，覆盖右边原本显示的命令
+. 点击左侧的Utilities，双击"Run AppleScript"，右边弹出对话框，覆盖黏贴下面的命令(参见第14步)
 
 ```
 do shell script "cd ~/Desktop/finalspeed; sudo java -jar finalspeed_client.jar" with administrator privileges
 ```
 
 点击右上角的RUN(三角形)，输入开机密码，按command+s保存，文件名自己取，保存到Application(应用)里面。你可以按F4查看到，把生成的.app文件拖到Docker，参照SS的开机启动依样画葫芦。
+
+此后，每当开机只要输一遍密码，即可超速科学上网
 
 
 **一些常用的命令(参考)**
