@@ -388,4 +388,6 @@ sudo ssserver -c /etc/shadowsocks.json  -d stop #停止SS
 ---
 **shadowsocks桌面端下载**
 
-[https://shadowsocks.org/en/download/clients.html](https://shadowsocks.org/en/download/clients.html)
+Windows 7 or above: 2.5.6.zip
+
+[https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
