@@ -1,7 +1,17 @@
-### **[原创]自建Shadowsocks教程，速度安全，兼而有之，适合非IT专业人士 (限18岁以上**
+### **[原创]自建Shadowsocks教程，一整套翻墙方案，翻墙，速度，安全，面面俱到，适合非IT专业人士**
 
-### **[原创]一整套翻墙方案，翻墙，速度，安全，面面俱到**
-
+<table class="table table-bordered table-striped table-condensed">
+   <tr>
+   <td>  </td>
+   <td>WIN</td>
+   <td>OS X</td>
+   <tr>
+   <tr>
+   <td>添加到收藏夹</td>
+   <td>ctrl+D</td>
+   <td>command+D</td>
+   <tr>
+</table>
 
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 
