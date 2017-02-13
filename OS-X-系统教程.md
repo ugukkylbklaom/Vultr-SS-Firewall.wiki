@@ -388,7 +388,7 @@ vim /etc/rc.local
 #设置开机启动  
 #按i进入insert编辑
 #可以看到第10步中让SS开机启动的命令，你可以在它前面加#注释掉
-#加一句 sudo ss-bash/ssadmin.sh start  让ss-bash开机启动
+#加一句 sudo /home/A/ss-bash/ssadmin.sh start  让ss-bash开机启动
 #按ESC  :wq 退出并保存
 
 
