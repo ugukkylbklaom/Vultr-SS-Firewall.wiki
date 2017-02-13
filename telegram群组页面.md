@@ -6,6 +6,22 @@
 ---
 ###Telegram 下载
 
+win
+
+[https://updates.tdesktop.com/tsetup/tportable.0.9.44.zip](https://updates.tdesktop.com/tsetup/tportable.0.9.44.zip)
+
+或
+
+[https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
+
+OS X
+
+[https://updates.tdesktop.com/tmac/tsetup.0.9.44.dmg](https://updates.tdesktop.com/tmac/tsetup.0.9.44.dmg)
+
+或
+
+[https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
+
 
 安卓  (Goolge play apk)
 
@@ -32,22 +48,6 @@ Chrome 扩展
 firefox
 
 [https://marketplace.firefox.com/app/telegram/](https://marketplace.firefox.com/app/telegram/)
-
-win
-
-[https://updates.tdesktop.com/tsetup/tportable.0.9.44.zip](https://updates.tdesktop.com/tsetup/tportable.0.9.44.zip)
-
-或
-
-[https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
-
-OS X
-
-[https://updates.tdesktop.com/tmac/tsetup.0.9.44.dmg](https://updates.tdesktop.com/tmac/tsetup.0.9.44.dmg)
-
-或
-
-[https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
 
 Linux 64
 
