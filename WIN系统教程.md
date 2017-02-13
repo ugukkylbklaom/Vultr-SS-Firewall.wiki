@@ -268,19 +268,15 @@ chmod +x /etc/rc.local
 #设置开机启动
 
 vim /etc/rc.local
-#按i编辑，另起一行，加入一条 sh /etc/init.d/finalspeed
+#按i编辑，另起一行，加入一条 sh /fs/start.sh
 #然后按ESC推出，输入 :wq  保存 退出
-
 crontab -e
 #编辑crontab
+#按i编辑
 
-0 3 * * *  sh /etc/init.d/finalspeed restart
-#每天晚上3点自动重启，加入0 3 * * *  sh /etc/init.d/finalspeed restart
-
-sh /etc/init.d/finalspeed start; tail -f /fs/server.log
-#重新启动
+0 3 * * *  sh /fs/restart.sh
+#每天晚上3点自动重启
 #然后按ESC推出，输入 :wq  保存 退出
-
 ```
 
 ###13、服务器端操作：PuTTY1
@@ -302,6 +298,7 @@ sudo ss-bash/ssadmin.sh add port password  limits
 #只有ss-bash/ssmlt.json中的用户才能正常使用SS
 #当10G用完后就会断网，此时fianlspeed中还可以看到ping值但是无法联网
 #你需要估算自己的使用量，在sudo crontab中加入定时命令，定时清空使用量
+#crontab的格式见 http://www.nncron.ru/help/EN/working/cron-format.htm
 
 vim ss-bash/ssadmin.sh
 #修改ss的日志位置，保证日志正常输出
@@ -323,22 +320,31 @@ vim ss-bash/sslib.sh
 sudo crontab -e
 #进入crontab，按i编辑
 
-5 0 1 * * root sudo ss-bash/ssadmin.sh reset_all_used
+5 0 1 * * sudo /home/A/ss-bash/ssadmin.sh reset_all_used
 #加入此条命令
 #表示每月1日0点5分的时候 全部用户流量限制置零
 
+
 按esc键，输入:wq
 #退出crontab并保存
+
+service crond restart
+#重启crontab
+
+vim /etc/sudoers
+#按i编辑，在第56行的Defaults  requiretty前面加注释符#
 
 sudo ss-bash/ssadmin.sh restart
 #重新启动ss-bash
 
 vim /etc/rc.local  
-#设置开机启动  
-#按i进入insert编辑
+#设置开机启动，按i编辑
+
 #可以看到第10步中让SS开机启动的命令，你可以在它前面加#注释掉
-#加一句 sudo ss-bash/ssadmin.sh start  让ss-bash开机启动
-#按ESC  :wq 退出并保存
+#改成 #ssserver -c /etc/shadowsocks.json -d start
+
+sudo /home/A/ss-bash/ssadmin.sh start
+#添加让ss-bash开机启动，按ESC  :wq 退出并保存
 
 
 #一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 
