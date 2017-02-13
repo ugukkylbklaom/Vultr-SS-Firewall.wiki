@@ -1,17 +1,6 @@
-### **[原创]自建Shadowsocks教程，一整套翻墙方案，翻墙，速度，安全，面面俱到，适合非IT专业人士**
+### **[原创]一整套科学上网教程，翻墙，速度，安全，面面俱到，适合非IT专业人士**
 
-<table class="table table-bordered table-striped table-condensed">
-   <tr>
-   <td>  </td>
-   <td>WIN</td>
-   <td>OS X</td>
-   <tr>
-   <tr>
-   <td>添加到收藏夹</td>
-   <td>ctrl+D</td>
-   <td>command+D</td>
-   <tr>
-</table>
+添加到收藏夹: (WIN) ctrl+D  (OS X) Command+D
 
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 
@@ -19,15 +8,15 @@
 
 本超速科学上网教程可以：
 
-1. 0障碍 番羽 土啬
+1. 0障碍科学上网
 
 1. 上网速度满速,10M 可以看youtube 1080P，50M可以看4K(靠的是开源的finalspeed)
 
 1. 统计并限制多端口的流量，确保总量不会超出套餐的限制
 
-1. 服务器端安全性高(靠的是开源的fail2ban和iptables)
+1. 服务器端安全性高，避免被黑
 
-1. 支持手机，电脑等各种终端
+1. 支持手机，电脑等终端，且支持开机自动登录
 
 1. vultr支持设置快照(free)，IP被封后只要用快照覆盖，主机IP就会变了
 
