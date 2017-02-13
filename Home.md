@@ -1,6 +1,6 @@
 ### **[原创]一整套科学上网教程，翻墙，速度，安全，面面俱到，适合非IT专业人士**
 
-添加到收藏夹: (WIN) ctrl+D  (OS X) Command+D
+添加到收藏夹: (WIN) ctrl+D；(OS X) Command+D
 
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 
