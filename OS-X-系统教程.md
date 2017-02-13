@@ -385,11 +385,13 @@ sudo ss-bash/ssadmin.sh restart
 #重新启动ss-bash
 
 vim /etc/rc.local  
-#设置开机启动  
-#按i进入insert编辑
+#设置开机启动，按i编辑
+
 #可以看到第10步中让SS开机启动的命令，你可以在它前面加#注释掉
-#加一句 sudo /home/A/ss-bash/ssadmin.sh start  让ss-bash开机启动
-#按ESC  :wq 退出并保存
+#改成 #ssserver -c /etc/shadowsocks.json -d start
+
+sudo /home/A/ss-bash/ssadmin.sh start
+#添加让ss-bash开机启动，按ESC  :wq 退出并保存
 
 
 #一些常见的错误代码 sudo: ss-bash/ssadmin.sh: command not found , 
