@@ -320,7 +320,7 @@ vim ss-bash/sslib.sh
 sudo crontab -e
 #进入crontab，按i编辑
 
-5 0 1 * * sudo /home/A/ss-bash/ssadmin.sh reset_all_used
+5 0 1 * * sudo sh /home/A/ss-bash/ssadmin.sh reset_all_used
 #加入此条命令
 #表示每月1日0点5分的时候 全部用户流量限制置零
 
