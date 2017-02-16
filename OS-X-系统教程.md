@@ -380,6 +380,7 @@ service crond restart
 
 vim /etc/sudoers
 #按i编辑，在第56行的Defaults  requiretty前面加注释符#
+#按ESC  :wq 退出并保存
 
 sudo ss-bash/ssadmin.sh restart
 #重新启动ss-bash
