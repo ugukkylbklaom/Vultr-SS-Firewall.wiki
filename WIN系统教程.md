@@ -368,7 +368,7 @@ sudo /home/A/ss-bash/ssadmin.sh start
 
 下载到桌面
 
-下载地址  [Finalspeed 1.0.exe](https://github.com/91yun/finalspeed/raw/master/finalspeed_install1.0.exe)
+下载地址  [Finalspeed 1.0.exe](https://raw.githubusercontent.com/DonQvixote/FinalSpeed/master/finalspeed_server.zip)
 
 简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
 
