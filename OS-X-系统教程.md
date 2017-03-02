@@ -58,10 +58,10 @@ echo -e "\nA ALL=(ALL) ALL\n" >> /etc/sudoers; tail -3 /etc/sudoers
 #在A账户下利用 sudo su 可以转到ROOT账户
 #利用control+D来推出账户
 
-yum install iptables-services
+yum -y install iptables-services
 #安装防火墙
 
-yum install vim
+yum -y install vim
 #安装编辑器vim
 
 rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
@@ -223,7 +223,7 @@ sudo su
 #输密码，转回ROOT，密码在第3步中已设置
 
 rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
-yum install fail2ban
+yum -y install fail2ban
 #安装fail2ban
 
 cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
@@ -270,7 +270,7 @@ sudo service fail2ban restart
 VPS端安装Shadowsocks
 
 ```
-yum install python-setuptools && easy_install pip; yum install libevent; yum install python-devel; pip install gevent; yum install openssl-devel; yum install swig; yum install gcc; pip install M2Crypto; pip install shadowsocks
+yum -y install python-setuptools && easy_install pip; yum -y install libevent; yum -y install python-devel; pip install gevent; yum -y install openssl-devel; yum -y install swig; yum -y install gcc; pip install M2Crypto; pip install shadowsocks
 ##安装python-setuptools，easy_install pip，libevent，python-devel，
 ##gevent，openssl-devel，swig，gcc，M2Crypto，shadowsocks等安装包
 ##期间需要输入y来确认
@@ -342,7 +342,7 @@ crontab -e
 在VPS上进行流量统计
 
 ```
-yum install git; yum install bc; git clone https://github.com/hellofwy/ss-bash
+yum -y install git; yum -y install bc; git clone https://github.com/hellofwy/ss-bash
 #安装git
 #安装计算器
 #安装ss-bash
