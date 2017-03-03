@@ -287,6 +287,23 @@ crontab -e
 0 3 * * *  sh /fs/restart.sh
 #每天晚上3点自动重启
 #然后按ESC推出，输入 :wq  保存 退出
+
+iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
+iptables -I OUTPUT -p tcp --sport XXXX -j ACCEPT
+#开放第7步改掉的端口，以免以后无法登陆A账户和ROOT账户，XXX表示之前设置的端口
+
+iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
+#开放SS中的端口，XXXX为第10步所设的"server_port":XXX端口
+
+service iptables save  
+#保存更改
+
+service sshd restart
+##重启 SSH
+
+iptables -L -nv --line-number
+#查看iptables
+
 ```
 
 ###13、服务器端操作：PuTTY1
