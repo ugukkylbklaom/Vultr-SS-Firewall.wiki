@@ -67,8 +67,14 @@ echo -e "\nA ALL=(ALL) ALL\n" >> /etc/sudoers; tail -3 /etc/sudoers
 #在A账户下利用 sudo su 可以转到ROOT账户
 #利用control+D来推出账户
 
+systemctl disable firewalld
+#移除firewall
+
 yum -y install iptables-services
 #安装防火墙
+
+systemctl enable iptables
+#加入系统
 
 yum -y install vim
 #安装编辑器vim
