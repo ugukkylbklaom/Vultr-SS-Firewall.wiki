@@ -50,7 +50,7 @@ useradd A
 #建立非ROOT账户，A
 
 passwd A
-#为A设置密码，输入两次,此时ROOT账户和非ROOT账户都设置成功了，
+#为A设置密码，输入两次,此时ROOT账户和非ROOT账户置成功了，
 #在ROOT账户下可利用su A转到非ROOT账户
 
 echo -e "\nA ALL=(ALL) ALL\n" >> /etc/sudoers; tail -3 /etc/sudoers
@@ -58,8 +58,14 @@ echo -e "\nA ALL=(ALL) ALL\n" >> /etc/sudoers; tail -3 /etc/sudoers
 #在A账户下利用 sudo su 可以转到ROOT账户
 #利用control+D来推出账户
 
+systemctl disable firewalld
+#移除firewall
+
 yum -y install iptables-services
 #安装防火墙
+
+systemctl enable iptables
+#加入系统
 
 yum -y install vim
 #安装编辑器vim
