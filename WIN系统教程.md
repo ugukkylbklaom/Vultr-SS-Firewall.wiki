@@ -182,8 +182,7 @@ service sshd restart
 sudo su 
 #输密码，转回ROOT，密码在第3步中已设置
 
-rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
-yum -y install fail2ban
+yum -y install epel-release; yum -y install fail2ban
 #安装fail2ban
 
 cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
@@ -209,20 +208,26 @@ findtime  = 600
 # "maxretry" is the number of failures before a host get banned.
 maxretry = 3
 
-#找到[sshd]
-#改成下面，把dest=root改成dest=XXXX，因为刚才把端口22改成了XXXX
+#找到223行，回车，黏贴下面的内容，其中XXX第7步中修改后的端口
 
+[ssh-iptables]
 enabled  = true
 filter   = sshd
-action   = iptables[name=SSH, port=ssh, protocol=tcp]
+action   = iptables[name=SSH, port=xxx, protocol=tcp]
            sendmail-whois[name=SSH, dest=root, sender=fail2ban@example.com]
 logpath  = /var/log/secure
-maxretry = 5
+maxretry = 10
 
 按 esc 退出编辑，:wq  #保存并退出
 
-sudo service fail2ban restart
-#重启 fail2ban
+chkconfig --level 23 fail2ban on; service fail2ban start
+#启动 fail2ban
+
+iptables -L -nv --line-number
+#查看是否启动，正常启动则如下所示
+#num   pkts bytes target     prot opt in     out     source               destination         
+#1     1922  189K f2b-SSH    tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:第七步中的端口
+
 ```
 
 ###10、服务器端操作：PuTTY1
