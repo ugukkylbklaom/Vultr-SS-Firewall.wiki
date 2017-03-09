@@ -1,6 +1,6 @@
 ### **[原创]一整套科学上网教程，翻墙，速度，安全，面面俱到，适合非IT专业人士**
 
-只需$2.5/月，更有$30优惠券
+只需$2.5/月，目前充多少送多少活动，即时到账，最高$100
 
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 
