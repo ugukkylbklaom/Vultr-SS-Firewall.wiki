@@ -1,8 +1,7 @@
 # 如嫌麻烦，可[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2)购买，或者[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留下邮箱
 
 **注册、支付：**
-
-### 1、注册Paypal(有10$的新用户客户体验奖励)
+### 1、注册Paypal
 
 以下以带visa标识的信用卡为例，其他卡等同, 选Paypal是可以避免信用卡盗刷，万一被盗刷，Paypal的赔付速度也是很快的
 
@@ -12,26 +11,13 @@
 
 绑定你的信用卡/借记卡，Paypal会从你的信用卡/借记卡扣除小额的费用，等2-3天美元账单入账后，你会从入账单中看到4 位数的 code，在Paypal中输入4 位数的 code就认证完成了
 
-绑定完信用卡之后，[点击这里](https://www.paypal.com/selfhelp/contact/call)打客服电话，输入自己的动态识别码。
+###注册Vultr(充多少送多少活动)
 
-接通之后问先客服一些的问题(态度要好，礼貌用语要用足) ，比如
+点击  [优惠链接](http://www.vultr.com/?ref=6892882)  (充多少送多少，冲$5送$5，即时到账，最高送$100，使用期不限)
 
-请问外币消费的币种是什么，会统一转成美元吗？请问外币转换的费用怎么计算？用信用卡的话什么时候记账？如果用paypal后，信用卡被盗刷了怎么办？Paypal能提现吗，请问如何提现？
+进入官网，点Creat Account注册
 
-最后为了客户体验，本人能不能申请一个10$的红包，谢谢。如果她同意了，向他询问能否直接打到自己的账户余额，等10分钟就到Paypal账上了，这样就没有使用时间限制了。一般都会同意，不同意就换个客服再打
-
-###注册Vultr(20$的现金)
-
-点击
-
-
-[$10 优惠](http://www.vultr.com/?ref=6892882)  优惠链接(可得10$抵用现金，有效期一年，过期失效)
-
-进入官网，点Creat Account注册(请无视get $100 for free，那活动是冲$100送$100)
-
-支付方式选择[Paypal](https://paypal.com)(需要预存5$，直接预存Paypal的10$新手奖励）。
-
-**这样一共就有免费的20$，可以免费用8个月**
+支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少
 
 ###2、部署：
 
