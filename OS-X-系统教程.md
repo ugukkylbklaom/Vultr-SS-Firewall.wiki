@@ -15,7 +15,7 @@
 
 点击  [优惠链接](http://www.vultr.com/?ref=6892882)  (充多少送多少，冲$5送$5，即时到账，最高送$100，使用期不限)
 
-进入官网，点Creat Account注册
+进入官网，点Creat Account注册，在右边输入优惠码 VULTRMATCH ，点击apply
 
 支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少
 
