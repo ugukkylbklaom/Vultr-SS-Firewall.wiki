@@ -1,7 +1,7 @@
 # 如嫌麻烦，可[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2)购买，或者[点此](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/issues)留下邮箱
 
 **注册、支付：**
-### 1、注册Paypal
+###  1、注册Paypal
 
 以下以带visa标识的信用卡为例，其他卡等同, 选Paypal是可以避免信用卡盗刷，万一被盗刷，Paypal的赔付速度也是很快的
 
@@ -11,7 +11,7 @@
 
 绑定你的信用卡/借记卡，Paypal会从你的信用卡/借记卡扣除小额的费用，等2-3天美元账单入账后，你会从入账单中看到4 位数的 code，在Paypal中输入4 位数的 code就认证完成了
 
-###注册Vultr(充多少送多少活动)
+### 注册Vultr(充多少送多少活动)
 
 点击  [优惠链接](http://www.vultr.com/?ref=6892882)  (充多少送多少，冲$5送$5，即时到账，最高送$100，使用期不限)
 
@@ -19,11 +19,11 @@
 
 支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少
 
-###2、部署：
+### 2、部署：
 
 支付完毕后，回到Vulrt的界面，点击右侧的＋号，部署(deploy)一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择**CentOS 7**，套餐选$2.5/月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，点击该VPS，进入管理页面，可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
 
-###3、服务器端操作：打开terminal_1
+### 3、服务器端操作：打开terminal_1
 
 ```
 ssh root@IP_address
@@ -62,7 +62,7 @@ rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 
 ```
 
-###4、客户端操作：另开一个terminal_2，
+### 4、客户端操作：另开一个terminal_2，
 
 为A账户设置SSH Key
 
@@ -120,7 +120,7 @@ Warning: Permanently added 'XXXXXXXX' (RSA) to the list of known hosts. user@XXX
 ~/.ssh/authorized_keys  to make sure we haven't added extra keys that you weren't expecting.
 ```
 
-###5、服务器端操作：回到terminal_1
+### 5、服务器端操作：回到terminal_1
 
 设置服务器端公钥的权限
 
@@ -136,7 +136,7 @@ chattr +i /home/A/.ssh
 #防止重命名 ~/.ssh ，然后新建新的 ~/.ssh 目录和 authorized_keys 文件 攥改密码
 ```
 
-###6、新建一个terminal_3
+### 6、新建一个terminal_3
 
 检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的terminal_1
 
@@ -145,7 +145,7 @@ ssh -i  /Users/.ssh/id_rsa  A@XXXXX
 #尝试登陆，若成功就关闭terminal_3
 ```
 
-###7、服务器端操作：回到terminal_1
+### 7、服务器端操作：回到terminal_1
 
 ```
 vim /etc/ssh/sshd_config
@@ -185,7 +185,7 @@ service sshd restart
 #iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
 ```
 
-###8、客户端操作：回到terminal_2
+### 8、客户端操作：回到terminal_2
 
 在本机设置 config 文件方便 SSH-Key 登陆
 
@@ -206,7 +206,7 @@ ssh vps
 #输入ssh vps来验证能否登陆A，若成功登陆则关闭terminal_2
 ```
 
-###9、服务器端操作：返回terminal_1
+### 9、服务器端操作：返回terminal_1
 
 设置fail2ban，防止暴力破解
 
@@ -262,7 +262,7 @@ iptables -L -nv --line-number
 
 ```
 
-###10、服务器端操作：terminal_1
+### 10、服务器端操作：terminal_1
 
 VPS端安装Shadowsocks
 
@@ -300,7 +300,7 @@ service iptables save
 #保存iptables的更改
 ```
 
-###11、安装电脑端的SS
+### 11、安装电脑端的SS
 
 本机上新建一文件夹，文件名自己取。以下2选一，下到新建文件夹中
 
@@ -308,7 +308,7 @@ OS X ShadowsocksX: 2.6.3.dmg
 
 [https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg](https://github.com/shadowsocks/shadowsocks-iOS/releases/download/2.6.3/ShadowsocksX-2.6.3.dmg)
 
-###12、服务器端操作：terminal_1
+### 12、服务器端操作：terminal_1
 
 VPS端安装FS
 
@@ -350,7 +350,7 @@ iptables -L -nv --line-number
 
 ```
 
-###13、服务器端操作：terminal_1
+### 13、服务器端操作：terminal_1
 
 在VPS上进行流量统计
 
@@ -424,7 +424,7 @@ sudo /home/A/ss-bash/ssadmin.sh start
 
 ```
 
-###14、电脑端安装FS以及使用教程，永远不要更新FS
+### 14、电脑端安装FS以及使用教程，永远不要更新FS
 
 下载到桌面
 
@@ -461,7 +461,7 @@ sudo java -jar finalspeed_client.jar
 
 按照上面的链接设置好shadowsocks和finalspeed后，即可超速科学上网了。
 
-###15、设置SS开机启动和FS开机启动 (可选，仅供方便)
+### 15、设置SS开机启动和FS开机启动 (可选，仅供方便)
 
 . 先把SS和FS都关闭
 
