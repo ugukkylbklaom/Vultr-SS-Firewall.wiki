@@ -2,7 +2,7 @@
 
 **注册、支付：**
 
-### 1、注册Paypal
+###  1、注册Paypal
 
 以下以带visa标识的信用卡为例，其他卡等同, 选Paypal是可以避免信用卡盗刷，万一被盗刷，Paypal的赔付速度也是很快的
 
@@ -12,7 +12,7 @@
 
 绑定你的信用卡/借记卡，Paypal会从你的信用卡/借记卡扣除小额的费用，等2-3天美元账单入账后，你会从入账单中看到4 位数的 code，在Paypal中输入4 位数的 code就认证完成了
 
-###注册Vultr(充多少送多少活动)
+### 注册Vultr(充多少送多少活动)
 
 点击  [优惠链接](http://www.vultr.com/?ref=6892882)  (充多少送多少，冲$5送$5，即时到账，最高送$100，使用期不限)
 
@@ -20,11 +20,11 @@
 
 支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少
 
-###2、部署：
+### 2、部署：
 
 支付完毕后，回到Vulrt的界面，点击右侧的＋号，部署(deploy)一个新的VPS(虚拟服务器)。名字自己取，IP选择日本，操作系统选择**CentOS 7**，套餐选$2.5/月的。点生成，之后跳转到管理页面，当显示绿色的running时，该VPS就部署好了，点击该VPS，进入管理页面，可以看到VPS的IP，在VPS管理页面点那个眼睛，可以看到你的ROOT账户的密码。
 
-### 下载PuTTY到本地，并安装，用来登陆vps，PuTTY支持复制黏贴
+###  下载PuTTY到本地，并安装，用来登陆vps，PuTTY支持复制黏贴
 
 PuTTY beta 0.6 For Windows on Intel x86
 
@@ -33,7 +33,7 @@ PuTTY beta 0.6 For Windows on Intel x86
 MD5：ba78410702f0cc8453da1afbb2a8b670
 
 
-###3、服务器端操作：打开PuTTY1
+### 3、服务器端操作：打开PuTTY1
 
 ```
 在框内填写VPS的IP地址，端口为默认的22，按打开(open)，输入root
@@ -72,7 +72,7 @@ rm -rf /etc/localtime; ln -s /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 
 ```
 
-###4、客户端操作：下载密钥生成器puttygen.exe
+### 4、客户端操作：下载密钥生成器puttygen.exe
 
 为A账户设置SSH Key
 
@@ -84,7 +84,7 @@ MD5: d7c4f999b973655b3542fc1f3864717e
 
 点击保存私钥(Save Private Key),是(Y)，命名为key，选择一个文件夹保存，要记住这个地址
 
-###5、服务器端操作：回到PuTTY1
+### 5、服务器端操作：回到PuTTY1
 
 设置服务器端公钥，并限制其权限
 
@@ -104,7 +104,7 @@ chattr +i /home/A/.ssh
 #防止重命名 ~/.ssh ，然后新建新的 ~/.ssh 目录和 authorized_keys 文件 攥改密码
 ```
 
-###6、另开一个PuTTY2
+### 6、另开一个PuTTY2
 
 检验A是否能够用SSHKey登陆，因为SSH可重复登陆VPS，所以不用关闭原有的PuTTY1。
 
@@ -117,7 +117,7 @@ chattr +i /home/A/.ssh
 以后使用只要点击Load，之后open
 
 
-###7、服务器端操作：回到PuTTY1
+### 7、服务器端操作：回到PuTTY1
 
 ```
 vim /etc/ssh/sshd_config
@@ -157,11 +157,11 @@ service sshd restart
 #iptables -I INPUT 6    #新建规则插入到INPUT中 为第6条
 ```
 
-###8、客户端操作：新建PuTTY2，修改登录端口
+### 8、客户端操作：新建PuTTY2，修改登录端口
 
 点load，把port栏的22改成第七步中你修改的XXX，点Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
 
-###9、服务器端操作：返回PuTTY1
+### 9、服务器端操作：返回PuTTY1
 
 设置fail2ban，防止暴力破解
 
@@ -217,7 +217,7 @@ iptables -L -nv --line-number
 
 ```
 
-###10、服务器端操作：PuTTY1
+### 10、服务器端操作：PuTTY1
 
 VPS端安装Shadowsocks
 
@@ -255,7 +255,7 @@ service iptables save
 #保存iptables的更改
 ```
 
-###11、安装电脑端的SS
+### 11、安装电脑端的SS
 
 本机上新建一文件夹，文件名自己取。以下2选一，下到新建文件夹中
 
@@ -263,7 +263,7 @@ Windows 7 or above: 2.5.6.zip
 
 [https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip](https://github.com/shadowsocks/shadowsocks-csharp/releases/download/2.5.6/Shadowsocks-win-2.5.6.zip)
 
-###12、服务器端操作：PuTTY1
+### 12、服务器端操作：PuTTY1
 
 VPS端安装FS
 
@@ -304,7 +304,7 @@ iptables -L -nv --line-number
 
 ```
 
-###13、服务器端操作：PuTTY1
+### 13、服务器端操作：PuTTY1
 
 在VPS上进行流量统计
 
@@ -379,7 +379,7 @@ sudo /home/A/ss-bash/ssadmin.sh start
 
 ```
 
-###14、电脑端安装FS以及使用教程，永远不要更新FS
+### 14、电脑端安装FS以及使用教程，永远不要更新FS
 
 下载到桌面
 
