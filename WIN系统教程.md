@@ -268,7 +268,7 @@ Windows 7 or above: 2.5.6.zip
 VPS端安装FS
 
 ```
-rm -f install_fs.sh; wget https://raw.githubusercontent.com/DonQvixote/FinalSpeed/master/install_fs.sh; chmod +x install_fs.sh; ./install_fs.sh 2>&1 | tee install.log
+rm -f install_fs.sh; wget https://raw.githubusercontent.com/ugukkylbklaom/Vultr-SS-Firewall/master/install_fs.sh; chmod +x install_fs.sh; ./install_fs.sh 2>&1 | tee install.log
 #一键安装，需要按y确认
 #查看日志，如果有success字样则表示成功安装。按ctrl+c退出
 
