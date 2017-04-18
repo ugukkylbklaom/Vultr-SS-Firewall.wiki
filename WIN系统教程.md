@@ -379,7 +379,23 @@ sudo /home/A/ss-bash/ssadmin.sh start
 
 ```
 
-### 14、电脑端安装FS以及使用教程，永远不要更新FS
+
+### 14、搭建BBR
+```
+sudo rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org; sudo rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm; sudo yum --enablerepo=elrepo-kernel install kernel-ml -y; sudo egrep ^menuentry /etc/grub2.cfg | cut -f 2 -d \’; sudo grub2-set-default 1
+#更新内核
+
+sudo shutdown -r now
+#重启vps，之后用putty重新连上vps，sudo su切换到root权限
+
+echo 'net.core.default_qdisc=fq' | sudo tee -a /etc/sysctl.conf; echo 'net.ipv4.tcp_congestion_control=bbr' | sudo tee -a /etc/sysctl.conf; sudo sysctl -p; sudo sysctl net.ipv4.tcp_available_congestion_control
+#搭建bbr
+
+lsmod | grep bbr
+#检验结果，若出现 tcp_bbr         XXX  XXX 表示搭建成功
+```
+
+### 15、电脑端安装FS以及使用教程，永远不要更新FS
 
 下载到桌面
 
