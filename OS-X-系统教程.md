@@ -427,11 +427,17 @@ sudo /home/A/ss-bash/ssadmin.sh start
 
 ### 14、搭建BBR
 ```
-sudo rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org; sudo rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm; sudo yum --enablerepo=elrepo-kernel install kernel-ml -y; sudo egrep ^menuentry /etc/grub2.cfg | cut -f 2 -d \’; sudo grub2-set-default 1
+sudo rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org; sudo rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm; sudo yum --enablerepo=elrepo-kernel install kernel-ml -y; sudo egrep ^menuentry /etc/grub2.cfg | cut -f 2 -d \’; 
 #更新内核
 
-sudo shutdown -r now
-#重启vps，之后用putty重新连上vps，sudo su切换到root权限
+awk -F\' '$1=="menuentry " {print i++ " : " $2}' /etc/grub2.cfg
+#检查4.10内核的位置，最前面的数字，例如，0，1，2就代表内核的位置
+
+sudo grub2-set-default X
+#X改成4.10的位置，如果4.10最左边的是2，那么命令为sudo grub2-set-default 2
+
+reboot
+#重启vps，重新连上vps，sudo su切换到root权限
 
 echo 'net.core.default_qdisc=fq' | sudo tee -a /etc/sysctl.conf; echo 'net.ipv4.tcp_congestion_control=bbr' | sudo tee -a /etc/sysctl.conf; sudo sysctl -p; sudo sysctl net.ipv4.tcp_available_congestion_control
 #搭建bbr
