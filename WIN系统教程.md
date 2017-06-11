@@ -394,10 +394,10 @@ sudo rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org; sudo rpm -Uvh h
 #更新内核
 
 awk -F\' '$1=="menuentry " {print i++ " : " $2}' /etc/grub2.cfg
-#检查4.10内核的位置，最前面的数字，例如，0，1，2就代表内核的位置
+#检查4.X内核的位置，最前面的数字，例如，0，1，2就代表内核的位置
 
-sudo grub2-set-default X
-#X改成4.10的位置，如果4.10最左边的是2，那么命令为sudo grub2-set-default 2
+sudo grub2-set-default Y
+#Y改成4.X的位置，如果4.X最左边的是2，那么命令为sudo grub2-set-default 2
 
 reboot
 #重启vps，之后用putty重新连上vps，sudo su切换到root权限
