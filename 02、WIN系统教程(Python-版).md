@@ -125,9 +125,11 @@ chattr +i /home/A/.ssh
 
 点击左侧的SSH-Auth，点击右侧Browse，私钥地址为第四步中保存的地址，添加私钥
 
-点击左侧的Session，点击右侧中间的Default Settings，点击Save，点击open，看是否成功，成功则关闭PuTTY2
+点击左侧的Session，点击右侧中间的Default Settings，点击Save，点击open，输入账户A的密码(第3步中设置)，回车
 
-以后使用只要点击Load，之后open
+看是否成功，成功则关闭PuTTY2
+
+以后使用只要点击Load，之后open，输入密码，回车即可
 
 
 ### 7、服务器端操作：回到PuTTY1
