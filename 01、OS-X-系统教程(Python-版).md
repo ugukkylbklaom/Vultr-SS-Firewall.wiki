@@ -282,7 +282,7 @@ yum -y install python-setuptools && easy_install pip; yum -y install libevent; y
 
 vim /etc/shadowsocks.json  
 #按i编辑 (记得把注释内容(#所标记)整行删去，
-#复制的时候注意要英文半角，中文字符会报错)
+#黏贴的时候注意结果要英文半角，中文字符会报错)
 
 {
     "server":"0.0.0.0",
