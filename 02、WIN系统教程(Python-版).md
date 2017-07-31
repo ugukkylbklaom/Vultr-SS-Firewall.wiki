@@ -99,8 +99,8 @@ MD5: d7c4f999b973655b3542fc1f3864717e
 设置服务器端公钥，并限制其权限
 
 ```
-sudo su
-#回车，进入ROOT账户，输入密码回车。
+mkdir /home/A/.ssh
+#新建文件夹/home/A/.ssh
 
 vim /home/A/.ssh/authorized_keys
 #设置公钥文件，按i编辑，把puttygen生成的公钥整个复制过来
