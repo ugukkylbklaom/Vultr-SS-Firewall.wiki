@@ -47,7 +47,7 @@ MD5：ba78410702f0cc8453da1afbb2a8b670
 在框内填写VPS的IP地址，端口为默认的22，点击打开(open)，输入root
 #利用PuTTY登陆 ROOT账户，输入密码，密码在此台vps管理页面的Password:
 #点击后面两个正方形，复制密码，粘贴到Putty(密码不会显示)，直接回车。(Putty支持右键以及中键复制，具体见
-#(3.1.1 Copying and pasting text)[http://the.earth.li/~sgtatham/putty/0.52/htmldoc/Chapter3.html])
+#[3.1.1 Copying and pasting text](http://the.earth.li/~sgtatham/putty/0.52/htmldoc/Chapter3.html))
 #当光标变成[ROOT@vultr ~]就说明当前你用ROOT账户登录VPS成功，
 #通过@vultr 前的字母来判定当前是哪个账户
 
