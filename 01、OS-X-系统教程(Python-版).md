@@ -36,7 +36,7 @@
 ```
 ssh root@IP_address
 #利用SSH登陆 ROOT账户，然后输入yes，输入密码，密码在此台vps管理页面的Password:
-#后面两个正方形，点击＝复制密码
+#点击后面两个正方形，复制密码，粘贴到terminal_1(密码不会显示)，直接回车。
 #当光标变成[ROOT@vultr ~]就说明当前你用ROOT账户登录VPS成功，
 #通过@vultr 前的字母来判定当前是哪个账户
 
