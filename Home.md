@@ -5,9 +5,9 @@
 <meta name="翻墙, Shadowsocks, SS, Vultr, VPN, VPS, Fail2ban, iptables, ssh, MAC, OS X, Windows" content="HTML XHTML" />
 
 ---
-1. OS X 系统教程：[Python版](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/01%E3%80%81OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B(Python-%E7%89%88))
+1. OS X 系统教程：[python版](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/01%E3%80%81OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B(Python-%E7%89%88))[libev版](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/03%E3%80%81OS-X-%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B(libev-%E7%89%88))
 
-1. WIN系统教程：[Python版](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/02%E3%80%81WIN%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B(Python-%E7%89%88))
+1. WIN系统教程：[python版](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/02%E3%80%81WIN%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B(Python-%E7%89%88))[libev版](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/04%E3%80%81WIN%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B(libev-%E7%89%88))
 
 ## 添加到收藏夹: (WIN) ctrl+D；(OS X) Command+D
 
