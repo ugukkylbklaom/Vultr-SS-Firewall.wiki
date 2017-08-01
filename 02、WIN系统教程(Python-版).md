@@ -130,7 +130,8 @@ chattr +i /home/A/.ssh
 看是否成功，成功则关闭PuTTY2
 
 以后使用只要点击Load，之后open，输入密码，回车即可
-
+(若需要删除重建，在Saved Sessions框内添加新机器的命名，
+第六步中添加的内容全部删除，IP改成新的，port改回22，点击Save，点击open)
 
 ### 7、服务器端操作：回到PuTTY1
 
