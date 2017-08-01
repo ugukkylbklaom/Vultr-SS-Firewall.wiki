@@ -159,7 +159,8 @@ ssh -i  /Users/.ssh/id_rsa  A@XXXXX
 vim /etc/ssh/sshd_config
 #编辑 config 文件，按i编辑
 
-利用滚轮下翻，确保各条目所示的状态和下面对应(去掉注释符号#及注释内容)
+利用滚轮或方向键下翻，确保各条目所示的状态和下面对应
+(去掉注释符号#及注释内容，右下角数字表示光标位置，1，1表示第一行第一列，通过方向键移动光标)
 
 将 #Port 22改为                    Port XXXX    #改默认端口为XXX，XXX为数字，第18行
 PermitRootLogin                    no           #禁止 ROOT 通过SSH登陆，第50行
