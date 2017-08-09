@@ -91,8 +91,8 @@ Enter passphrase (empty for no passphrase):
 Enter same passphrase again:
 #确认密码
  
-Your identification has been saved in /user/.ssh /id_rsa. #私钥 地址
-Your public key has been saved in /user/.ssh /id_rsa.pub. #公钥 地址
+Your identification has been saved in /user/.ssh/id_rsa. #私钥 地址
+Your public key has been saved in /user/.ssh/id_rsa.pub. #公钥 地址
 The key fingerprint is:
 05:71:53:92:96:ba:53:20:55:15:7e:5d:59:85:32:e4 root@test
 The key's randomart image is:
@@ -110,14 +110,14 @@ The key's randomart image is:
 chmod 700 ~/.ssh
 #对~/.ssh设置700权限，这里不赘述权限相关的内容，有兴趣的同学可以自己查资料
 
-chmod 600 /user/.ssh /id_rsa 
+chmod 600 /user/.ssh/id_rsa 
 #对私钥赋予 600 的权限，user是自己电脑的用户名
 
 brew install ssh-copy-id
 #安装ssh-copy-id工具
 
-ssh-copy-id -i /user/.ssh /id_rsa.pub A@IP_address
-#把公钥 /user/.ssh /id_rsa.pub
+ssh-copy-id -i /user/.ssh/id_rsa.pub A@IP_address
+#把公钥 /user/.ssh/id_rsa.pub
 #上传到账户 A 中的 /home/A/.ssh/authorized_keys
  
 The authenticity of host 'XXXXXX (XXXXXXX)' can't be established.
@@ -199,7 +199,7 @@ service sshd restart
 在本机设置 config 文件方便 SSH-Key 登陆
 
 ```
-vi ~/.ssh/config  
+vim ~/.ssh/config  
 #在私钥所在的.ssh 文件夹内新建一个 config 文件
  
 按 i 编辑，复制以下内容
@@ -207,7 +207,7 @@ Host          vps                       #这个名字随意，感觉像调用函
 HostName      IP_address                #IP 地址，即VPS的域名
 Port          XXXXX                     #服务器端开放的 ssh 端口，第 7 步中改的端口
 User          A                         #登录的用户名
-IdentityFile  ~/.ssh/ id_rsa            #使用的密钥文件密钥文件，本地私钥地址
+IdentityFile  ~/.ssh/id_rsa            #使用的密钥文件密钥文件，本地私钥地址
 
 按 esc 退出编辑，输入:wq 退出并保存。
 
