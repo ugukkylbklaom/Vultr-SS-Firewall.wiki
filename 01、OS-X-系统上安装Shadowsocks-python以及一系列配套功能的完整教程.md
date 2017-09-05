@@ -19,13 +19,13 @@
 ->勾选该银联借记卡->点击 兑换选项->选择 在给我的账单中使用卖家列出的币种->提交
 ```
 
-### 注册Vultr(充多少送多少活动)
+### 注册Vultr ~~(充多少送多少活动)~~ 目前无优惠活动
 
-点击  [优惠链接](https://www.vultr.com/?ref=6917132-3B)  (充多少送多少，冲$5送$5，即时到账，最高送$100，使用期不限)
+点击  [注册链接](https://www.vultr.com/?ref=6917132-3B)  ~~(充多少送多少，冲$5送$5，即时到账，最高送$100，使用期不限)~~
 
-进入官网，点Creat Account注册，在右边输入优惠码 VULTRMATCH ，点击apply
+进入官网，点Creat Account注册，~~在右边输入优惠码 VULTRMATCH~~ ，点击apply
 
-支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少  **(选择Alipay 可直接用RMB付款)**
+支付方式在左边选择[Paypal](https://paypal.com)  ~~充多少送多少~~ **(选择Alipay 可直接用RMB付款)**
 
 ### 2、部署：
 
