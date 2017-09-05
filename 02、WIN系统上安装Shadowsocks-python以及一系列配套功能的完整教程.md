@@ -2,7 +2,7 @@
 
 **注册、支付：**
 
-###  1、注册Paypal
+###  1、注册Paypal (已支持支付宝RMB支付)
 
 以下以带visa标识的信用卡为例，其他卡等同, 选Paypal是可以避免信用卡盗刷，万一被盗刷，Paypal的赔付速度也是很快的
 
@@ -26,7 +26,7 @@
 
 进入官网，点Creat Account注册，在右边输入优惠码 VULTRMATCH ，点击apply
 
-支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少
+支付方式在左边选择[Paypal](https://paypal.com)  充多少送多少 **(选择Alipay 可直接用RMB支付)**
 
 ### 2、部署：
 
