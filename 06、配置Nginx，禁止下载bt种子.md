@@ -17,6 +17,9 @@ sudo chmod +x /etc/init.d/nginx;
 
 ### 3、修改配置文件
 ```
+vim /etc/init.d/nginx;
+#按i编辑
+
 server {
      listen 0.0.0.0:自定义端口;
      resolver 8.8.8.8;
