@@ -37,6 +37,7 @@ server {
      }
  }
 #修改server段如上
+#按esc 输入 :wq 推出并保存
 ```
 
 ### 4、启动Nginx
