@@ -72,7 +72,7 @@ yum install httpd-tools -y;
 #安装相关工具
 
 htpasswd -c /etc/nginx/.nginx_wd A
-#给登陆账户A设置密码
+#给登陆账户A设置密码，账户名可更换
 #照着屏幕提示来
 #/etc/nginx/.nginx_wd为密码所在文件
 ```
