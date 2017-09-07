@@ -55,6 +55,7 @@ user A;
 }
 #修改server段如上
 #开放/var/www索引，修改端口，把port按需修改，例如1234，并需要账户密码才能登陆
+#按esc 输入 :wq 推出并保存
 ```
 
 ### 4、修改fastcgi.conf
@@ -63,6 +64,7 @@ vim /etc/nginx/fastcgi.conf
 #按i编辑，17行改成如下
 #fastcgi_param SERVER_SOFTWARE nginx;
 #隐藏Nginx版本号，增加安全性
+#按esc 输入 :wq 推出并保存
 ```
 ### 5、新建登陆账户与密码
 ```
