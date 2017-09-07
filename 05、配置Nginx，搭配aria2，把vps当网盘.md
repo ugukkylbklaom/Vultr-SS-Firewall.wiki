@@ -79,7 +79,7 @@ htpasswd -c /etc/nginx/.nginx_wd A
 ```
 chmod 004 /etc/nginx/.nginx_wd;
 chattr +i /etc/nginx/.nginx_wd;
-chattr +i /etc/nginx；
+chattr +i /etc/nginx;
 #权限相关详细内容见 https://www.freebsd.org/doc/zh_CN.UTF-8/books/handbook/permissions.html
 ```
 
