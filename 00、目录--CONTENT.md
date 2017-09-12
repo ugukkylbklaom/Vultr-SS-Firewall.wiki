@@ -16,4 +16,4 @@
 
 [Telegram 下载](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/Telegram-%E4%B8%8B%E8%BD%BD)
 
-[telegram群组页面]（https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2）
+[telegram群组页面](https://github.com/ugukkylbklaom/Vultr-SS-Firewall/wiki/telegram%E7%BE%A4%E7%BB%84%E9%A1%B5%E9%9D%A2）
