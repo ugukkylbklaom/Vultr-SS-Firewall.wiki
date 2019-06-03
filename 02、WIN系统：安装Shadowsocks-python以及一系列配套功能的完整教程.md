@@ -36,7 +36,7 @@
 
 [活动3链接](https://www.vultr.com/promo/try50/?ref=7796119-4F)
 
-点击上述活动链接，进入官网，点Creat Account注册，设置完密码后进入支付页面，
+点击上述有效的活动链接，进入官网，点Creat Account注册，设置完密码后进入支付页面，
 
 在左边选择信用卡或者[Paypal](https://paypal.com)，自动满足活动3，
 
