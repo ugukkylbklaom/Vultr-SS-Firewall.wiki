@@ -26,17 +26,21 @@
 
 **目前活动：** 仅限信用卡和paypal支付，比特币和支付宝暂不支持此活动
 
-### 失效 【I) 新用户注册，充值就送25美金，金额有效期1年】
+### 失效 【  1) 新用户注册，充值就送25美金，金额有效期1年】
 
-### II)新用户注册，充多少送多少活动，最高送100美金。活动码：VULTRMATCH
+[活动1链接](https://www.vultr.com/?ref=7585495)
 
-点击  [活动I链接](https://www.vultr.com/?ref=7585495)  或者 [活动II链接](https://www.vultr.com/?ref=7585495)  
+### 失效【 2)新用户注册，充多少送多少活动，最高送100美金。活动码：VULTRMATCH】
 
-进入官网，点Creat Account注册，设置完密码后进入支付页面，
+[活动2链接](https://www.vultr.com/?ref=7585495)  
 
-在左边选择信用卡或者[Paypal](https://paypal.com)，自动满足活动II，
+### 有效【 3)新用户注册，送50美金。有效期30天】
 
-若没显示赠送金额，在Enter Code栏中输入 VULTRMATCH ，点击Apply
+[活动3链接](https://www.vultr.com/promo/try50/?ref=7796119-4F)
+
+点击上述活动链接，进入官网，点Creat Account注册，设置完密码后进入支付页面，
+
+在左边选择信用卡或者[Paypal](https://paypal.com)，自动满足活动3，
 
 选择充值额度，点击 Link Credit Card 或者 Pay with Paypal 
 
