@@ -184,6 +184,9 @@ iptables -I OUTPUT -p tcp --sport XXXX -j ACCEPT
 service iptables save  
 #保存更改
 
+service iptables restart
+#重启iptables
+
 service sshd restart
 ##重启 SSH
 
@@ -289,6 +292,9 @@ iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
 
 service iptables save
 #保存iptables的更改
+
+service iptables restart
+#重启iptables
 ```
 
 ### 11、安装电脑端的SS
@@ -331,6 +337,9 @@ iptables -I INPUT -p tcp --dport XXXX -j ACCEPT
 
 service iptables save  
 #保存更改
+
+service iptables restart
+#重启iptables
 
 service sshd restart
 ##重启 SSH
