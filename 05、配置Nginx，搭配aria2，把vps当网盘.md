@@ -18,6 +18,11 @@ sudo chmod +x /etc/init.d/nginx;
 ### 3、配置文件更改
 ```
 vim /etc/nginx/nginx.conf
+
+user A;
+#在第5行
+#更改使用账户，让非root账户运行Ningx，此处为A
+
 #按i编辑，把下列加到http那段中，第25行开始
 
     server_tokens      off;
@@ -38,10 +43,6 @@ deny IP;
 #设置IP白名单和黑名单，确保vps安全
 #若只允许IP_1登陆并禁止除此外的所有IP
 #设置成allow IP_1; deny all;
-
-user A;
-#在第5行
-#更改使用账户，让非root账户运行Ningx，此处为A
 
     server {
         listen       port default_server;
