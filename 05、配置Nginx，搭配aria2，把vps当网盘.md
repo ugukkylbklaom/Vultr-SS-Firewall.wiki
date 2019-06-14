@@ -18,12 +18,13 @@ sudo chmod +x /etc/init.d/nginx;
 ### 3、配置文件更改
 ```
 vim /etc/nginx/nginx.conf
+按i编辑
 
 user A;
 #在第5行
 #更改使用账户，让非root账户运行Ningx，此处为A
 
-#按i编辑，把下列加到http那段中，第25行开始
+#把下列加到http那段中，第25行开始
 
     server_tokens      off;
     sendfile            on;
