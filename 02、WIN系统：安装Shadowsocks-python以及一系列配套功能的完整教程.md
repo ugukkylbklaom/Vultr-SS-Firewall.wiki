@@ -440,7 +440,7 @@ lsmod | grep bbr
 
 下载到桌面
 
-下载地址  [Finalspeed 1.0.exe](https://raw.githubusercontent.com/DonQvixote/FinalSpeed/master/finalspeed_install1.0.exe)
+下载地址  [Finalspeed 1.2.exe](https://github.com/GladMonster/FinalSpeed/blob/master/finalspeed_install1.2.exe)
 
 简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
 
