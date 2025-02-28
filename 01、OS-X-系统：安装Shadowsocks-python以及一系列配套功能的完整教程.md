@@ -459,7 +459,7 @@ lsmod | grep bbr
 
 下载到桌面
 
-下载地址 [finalspeed 1.2](https://github.com/GladMonster/FinalSpeed/blob/master/finalspeed_server.zip)
+下载地址 [finalspeed 1.2.zip](https://github.com/GladMonster/FinalSpeed/blob/master/finalspeed_server.zip)
 
 简单来说，流程是：桌面端ss的端口号1->桌面端fs的端口号1->vps端ss的端口号2
 
